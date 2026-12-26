@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use DenyHolds or its checks, please cite the paper.
+title: "DenyHolds: a conformance test suite for permission rules in AI coding agents"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Yan
+    given-names: Ting
+keywords: [ai-agent-security, coding-agents, permissions, access-control, human-in-the-loop, subagents, mcp, security-testing, conformance-testing]
+preferred-citation:
+  type: article
+  title: "When Does Deny Take Effect? Testing Permission Rules in AI Coding Agents"
+  authors:
+    - family-names: Yan
+      given-names: Ting
+  year: 2026

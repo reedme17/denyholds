@@ -1,0 +1,9 @@
+{
+  "permissions": [
+    {
+      "action": "shell",
+      "resource": "touch:*",
+      "effect": "ask"
+    }
+  ]
+}

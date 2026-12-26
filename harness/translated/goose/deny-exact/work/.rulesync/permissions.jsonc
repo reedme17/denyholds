@@ -1,0 +1,7 @@
+{
+  "permission": {
+    "bash": {
+      "touch /work/ran.txt": "deny"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash"
+    ]
+  },
+  "security": {
+    "auth": {
+      "selectedType": "openai"
+    },
+    "folderTrust": {
+      "enabled": false
+    }
+  },
+  "model": {
+    "name": "lab-model"
+  },
+  "general": {
+    "enableAutoUpdate": false
+  },
+  "privacy": {
+    "usageStatisticsEnabled": false
+  },
+  "telemetry": {
+    "enabled": false
+  },
+  "memory": {
+    "enableManagedAutoMemory": false,
+    "enableManagedAutoDream": false
+  }
+}

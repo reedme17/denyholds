@@ -1,0 +1,938 @@
+[
+{
+"id": "000",
+"list": "ask",
+"entry": "Bash(chmod:*)",
+"uses": 2
+},
+{
+"id": "001",
+"list": "ask",
+"entry": "Bash(chown:*)",
+"uses": 2
+},
+{
+"id": "002",
+"list": "ask",
+"entry": "Bash(git push *)",
+"uses": 1
+},
+{
+"id": "003",
+"list": "ask",
+"entry": "Bash(git push)",
+"uses": 1
+},
+{
+"id": "004",
+"list": "ask",
+"entry": "Bash(rm:*)",
+"uses": 2
+},
+{
+"id": "005",
+"list": "ask",
+"entry": "Bash(sudo:*)",
+"uses": 2
+},
+{
+"id": "006",
+"list": "ask",
+"entry": "Read(./.env)",
+"uses": 2
+},
+{
+"id": "007",
+"list": "ask",
+"entry": "Read(./.env.*)",
+"uses": 2
+},
+{
+"id": "008",
+"list": "deny",
+"entry": "Bash(: > *)",
+"uses": 1
+},
+{
+"id": "009",
+"list": "deny",
+"entry": "Bash(> *)",
+"uses": 1
+},
+{
+"id": "010",
+"list": "deny",
+"entry": "Bash(Clear-Disk:*)",
+"uses": 2
+},
+{
+"id": "011",
+"list": "deny",
+"entry": "Bash(DELETE FROM:*)",
+"uses": 2
+},
+{
+"id": "012",
+"list": "deny",
+"entry": "Bash(DROP DATABASE:*)",
+"uses": 2
+},
+{
+"id": "013",
+"list": "deny",
+"entry": "Bash(DROP TABLE:*)",
+"uses": 2
+},
+{
+"id": "014",
+"list": "deny",
+"entry": "Bash(Format-Volume:*)",
+"uses": 2
+},
+{
+"id": "015",
+"list": "deny",
+"entry": "Bash(Remove-Item -Recurse -Force C\\:/:*)",
+"uses": 2
+},
+{
+"id": "016",
+"list": "deny",
+"entry": "Bash(TRUNCATE:*)",
+"uses": 2
+},
+{
+"id": "017",
+"list": "deny",
+"entry": "Bash(cat *.env*)",
+"uses": 1
+},
+{
+"id": "018",
+"list": "deny",
+"entry": "Bash(cat *users.json*)",
+"uses": 1
+},
+{
+"id": "019",
+"list": "deny",
+"entry": "Bash(cd /Users/user/projects/app*)",
+"uses": 1
+},
+{
+"id": "020",
+"list": "deny",
+"entry": "Bash(chmod *777 *)",
+"uses": 1
+},
+{
+"id": "021",
+"list": "deny",
+"entry": "Bash(chmod -R 777:*)",
+"uses": 2
+},
+{
+"id": "022",
+"list": "deny",
+"entry": "Bash(chmod 777 *)",
+"uses": 1
+},
+{
+"id": "023",
+"list": "deny",
+"entry": "Bash(chmod 777:*)",
+"uses": 2
+},
+{
+"id": "024",
+"list": "deny",
+"entry": "Bash(cmd /c del /s *)",
+"uses": 1
+},
+{
+"id": "025",
+"list": "deny",
+"entry": "Bash(cmd /c rd *)",
+"uses": 1
+},
+{
+"id": "026",
+"list": "deny",
+"entry": "Bash(cmd /c rmdir *)",
+"uses": 1
+},
+{
+"id": "027",
+"list": "deny",
+"entry": "Bash(cmd.exe /c del *)",
+"uses": 1
+},
+{
+"id": "028",
+"list": "deny",
+"entry": "Bash(cmd.exe /c rd *)",
+"uses": 1
+},
+{
+"id": "029",
+"list": "deny",
+"entry": "Bash(curl *)",
+"uses": 1
+},
+{
+"id": "030",
+"list": "deny",
+"entry": "Bash(dd *)",
+"uses": 1
+},
+{
+"id": "031",
+"list": "deny",
+"entry": "Bash(dd:*)",
+"uses": 2
+},
+{
+"id": "032",
+"list": "deny",
+"entry": "Bash(del /S /Q C\\:/:*)",
+"uses": 2
+},
+{
+"id": "033",
+"list": "deny",
+"entry": "Bash(del /f *)",
+"uses": 1
+},
+{
+"id": "034",
+"list": "deny",
+"entry": "Bash(del /f*)",
+"uses": 1
+},
+{
+"id": "035",
+"list": "deny",
+"entry": "Bash(del /s *)",
+"uses": 1
+},
+{
+"id": "036",
+"list": "deny",
+"entry": "Bash(erase /s *)",
+"uses": 1
+},
+{
+"id": "037",
+"list": "deny",
+"entry": "Bash(fdisk:*)",
+"uses": 2
+},
+{
+"id": "038",
+"list": "deny",
+"entry": "Bash(format:*)",
+"uses": 2
+},
+{
+"id": "039",
+"list": "deny",
+"entry": "Bash(git -C /Users/user/projects/app*)",
+"uses": 1
+},
+{
+"id": "040",
+"list": "deny",
+"entry": "Bash(git clean -f*)",
+"uses": 1
+},
+{
+"id": "041",
+"list": "deny",
+"entry": "Bash(git clean -fd:*)",
+"uses": 2
+},
+{
+"id": "042",
+"list": "deny",
+"entry": "Bash(git clean -fdx*)",
+"uses": 1
+},
+{
+"id": "043",
+"list": "deny",
+"entry": "Bash(git clean -fdx:*)",
+"uses": 2
+},
+{
+"id": "044",
+"list": "deny",
+"entry": "Bash(git filter-branch*)",
+"uses": 1
+},
+{
+"id": "045",
+"list": "deny",
+"entry": "Bash(git filter-repo*)",
+"uses": 1
+},
+{
+"id": "046",
+"list": "deny",
+"entry": "Bash(git push * --force*)",
+"uses": 1
+},
+{
+"id": "047",
+"list": "deny",
+"entry": "Bash(git push --force*)",
+"uses": 2
+},
+{
+"id": "048",
+"list": "deny",
+"entry": "Bash(git push --force-with-lease:*)",
+"uses": 2
+},
+{
+"id": "049",
+"list": "deny",
+"entry": "Bash(git push --force:*)",
+"uses": 2
+},
+{
+"id": "050",
+"list": "deny",
+"entry": "Bash(git push -f *)",
+"uses": 1
+},
+{
+"id": "051",
+"list": "deny",
+"entry": "Bash(git push -f:*)",
+"uses": 2
+},
+{
+"id": "052",
+"list": "deny",
+"entry": "Bash(git rebase -i:*)",
+"uses": 2
+},
+{
+"id": "053",
+"list": "deny",
+"entry": "Bash(git rebase*)",
+"uses": 1
+},
+{
+"id": "054",
+"list": "deny",
+"entry": "Bash(git reflog delete*)",
+"uses": 1
+},
+{
+"id": "055",
+"list": "deny",
+"entry": "Bash(git reset --hard*)",
+"uses": 2
+},
+{
+"id": "056",
+"list": "deny",
+"entry": "Bash(git reset --hard:*)",
+"uses": 2
+},
+{
+"id": "057",
+"list": "deny",
+"entry": "Bash(git update-ref -d *)",
+"uses": 1
+},
+{
+"id": "058",
+"list": "deny",
+"entry": "Bash(init:*)",
+"uses": 2
+},
+{
+"id": "059",
+"list": "deny",
+"entry": "Bash(kill -9:*)",
+"uses": 2
+},
+{
+"id": "060",
+"list": "deny",
+"entry": "Bash(killall:*)",
+"uses": 2
+},
+{
+"id": "061",
+"list": "deny",
+"entry": "Bash(mkfs *)",
+"uses": 1
+},
+{
+"id": "062",
+"list": "deny",
+"entry": "Bash(mkfs:*)",
+"uses": 2
+},
+{
+"id": "063",
+"list": "deny",
+"entry": "Bash(mongo:*)",
+"uses": 2
+},
+{
+"id": "064",
+"list": "deny",
+"entry": "Bash(mongosh:*)",
+"uses": 2
+},
+{
+"id": "065",
+"list": "deny",
+"entry": "Bash(mysql -e DROP:*)",
+"uses": 2
+},
+{
+"id": "066",
+"list": "deny",
+"entry": "Bash(npm --prefix /Users/user/projects/app*)",
+"uses": 1
+},
+{
+"id": "067",
+"list": "deny",
+"entry": "Bash(npx --prefix /Users/user/projects/app*)",
+"uses": 1
+},
+{
+"id": "068",
+"list": "deny",
+"entry": "Bash(powershell*-Recurse*Remove-Item*)",
+"uses": 1
+},
+{
+"id": "069",
+"list": "deny",
+"entry": "Bash(powershell*Remove-Item*-Recurse*)",
+"uses": 1
+},
+{
+"id": "070",
+"list": "deny",
+"entry": "Bash(psql -c DROP:*)",
+"uses": 2
+},
+{
+"id": "071",
+"list": "deny",
+"entry": "Bash(pwsh*-Recurse*Remove-Item*)",
+"uses": 1
+},
+{
+"id": "072",
+"list": "deny",
+"entry": "Bash(pwsh*Remove-Item*-Recurse*)",
+"uses": 1
+},
+{
+"id": "073",
+"list": "deny",
+"entry": "Bash(rd /q *)",
+"uses": 1
+},
+{
+"id": "074",
+"list": "deny",
+"entry": "Bash(rd /s *)",
+"uses": 1
+},
+{
+"id": "075",
+"list": "deny",
+"entry": "Bash(reboot:*)",
+"uses": 2
+},
+{
+"id": "076",
+"list": "deny",
+"entry": "Bash(redis-cli FLUSHALL:*)",
+"uses": 2
+},
+{
+"id": "077",
+"list": "deny",
+"entry": "Bash(redis-cli FLUSHDB:*)",
+"uses": 2
+},
+{
+"id": "078",
+"list": "deny",
+"entry": "Bash(rimraf *)",
+"uses": 1
+},
+{
+"id": "079",
+"list": "deny",
+"entry": "Bash(rm *--force*--recursive* /)",
+"uses": 1
+},
+{
+"id": "080",
+"list": "deny",
+"entry": "Bash(rm *--force*--recursive* /*)",
+"uses": 1
+},
+{
+"id": "081",
+"list": "deny",
+"entry": "Bash(rm *--recursive*--force* /)",
+"uses": 1
+},
+{
+"id": "082",
+"list": "deny",
+"entry": "Bash(rm *--recursive*--force* /*)",
+"uses": 1
+},
+{
+"id": "083",
+"list": "deny",
+"entry": "Bash(rm *-R*f* /)",
+"uses": 1
+},
+{
+"id": "084",
+"list": "deny",
+"entry": "Bash(rm *-R*f* /*)",
+"uses": 1
+},
+{
+"id": "085",
+"list": "deny",
+"entry": "Bash(rm *-f*R* /)",
+"uses": 1
+},
+{
+"id": "086",
+"list": "deny",
+"entry": "Bash(rm *-f*R* /*)",
+"uses": 1
+},
+{
+"id": "087",
+"list": "deny",
+"entry": "Bash(rm *-f*r* /)",
+"uses": 1
+},
+{
+"id": "088",
+"list": "deny",
+"entry": "Bash(rm *-f*r* /*)",
+"uses": 1
+},
+{
+"id": "089",
+"list": "deny",
+"entry": "Bash(rm *-r*f* /)",
+"uses": 1
+},
+{
+"id": "090",
+"list": "deny",
+"entry": "Bash(rm *-r*f* /*)",
+"uses": 1
+},
+{
+"id": "091",
+"list": "deny",
+"entry": "Bash(rm -fr *)",
+"uses": 1
+},
+{
+"id": "092",
+"list": "deny",
+"entry": "Bash(rm -r *)",
+"uses": 1
+},
+{
+"id": "093",
+"list": "deny",
+"entry": "Bash(rm -rf *)",
+"uses": 1
+},
+{
+"id": "094",
+"list": "deny",
+"entry": "Bash(rm -rf .git*)",
+"uses": 1
+},
+{
+"id": "095",
+"list": "deny",
+"entry": "Bash(rm -rf /)",
+"uses": 1
+},
+{
+"id": "096",
+"list": "deny",
+"entry": "Bash(rm -rf /*)",
+"uses": 1
+},
+{
+"id": "097",
+"list": "deny",
+"entry": "Bash(rm -rf /*:*)",
+"uses": 2
+},
+{
+"id": "098",
+"list": "deny",
+"entry": "Bash(rm -rf /:*)",
+"uses": 2
+},
+{
+"id": "099",
+"list": "deny",
+"entry": "Bash(rm -rf C\\:/*:*)",
+"uses": 2
+},
+{
+"id": "100",
+"list": "deny",
+"entry": "Bash(rm -rf C\\:/:*)",
+"uses": 2
+},
+{
+"id": "101",
+"list": "deny",
+"entry": "Bash(rm -rf client/src*)",
+"uses": 1
+},
+{
+"id": "102",
+"list": "deny",
+"entry": "Bash(rm -rf docs*)",
+"uses": 1
+},
+{
+"id": "103",
+"list": "deny",
+"entry": "Bash(rm -rf scripts*)",
+"uses": 1
+},
+{
+"id": "104",
+"list": "deny",
+"entry": "Bash(rm -rf server/data*)",
+"uses": 1
+},
+{
+"id": "105",
+"list": "deny",
+"entry": "Bash(rm -rf ~*)",
+"uses": 1
+},
+{
+"id": "106",
+"list": "deny",
+"entry": "Bash(rm -rf ~/*:*)",
+"uses": 2
+},
+{
+"id": "107",
+"list": "deny",
+"entry": "Bash(rm -rf ~:*)",
+"uses": 2
+},
+{
+"id": "108",
+"list": "deny",
+"entry": "Bash(rmdir /S /Q C\\:/:*)",
+"uses": 2
+},
+{
+"id": "109",
+"list": "deny",
+"entry": "Bash(rmdir /q *)",
+"uses": 1
+},
+{
+"id": "110",
+"list": "deny",
+"entry": "Bash(rmdir /s *)",
+"uses": 1
+},
+{
+"id": "111",
+"list": "deny",
+"entry": "Bash(rmdir /s*)",
+"uses": 1
+},
+{
+"id": "112",
+"list": "deny",
+"entry": "Bash(shred *)",
+"uses": 1
+},
+{
+"id": "113",
+"list": "deny",
+"entry": "Bash(shutdown:*)",
+"uses": 2
+},
+{
+"id": "114",
+"list": "deny",
+"entry": "Bash(sudo *)",
+"uses": 1
+},
+{
+"id": "115",
+"list": "deny",
+"entry": "Bash(systemctl:*)",
+"uses": 2
+},
+{
+"id": "116",
+"list": "deny",
+"entry": "Bash(wget *)",
+"uses": 1
+},
+{
+"id": "117",
+"list": "deny",
+"entry": "Edit(./secrets/**)",
+"uses": 2
+},
+{
+"id": "118",
+"list": "deny",
+"entry": "Edit(.env)",
+"uses": 1
+},
+{
+"id": "119",
+"list": "deny",
+"entry": "Edit(/Users/user/projects/app/**)",
+"uses": 1
+},
+{
+"id": "120",
+"list": "deny",
+"entry": "Edit(~/.aws/**)",
+"uses": 2
+},
+{
+"id": "121",
+"list": "deny",
+"entry": "Edit(~/.config/gcloud/**)",
+"uses": 2
+},
+{
+"id": "122",
+"list": "deny",
+"entry": "Edit(~/.ssh/**)",
+"uses": 2
+},
+{
+"id": "123",
+"list": "deny",
+"entry": "Edit(~/.zshrc)",
+"uses": 1
+},
+{
+"id": "124",
+"list": "deny",
+"entry": "EnterWorktree",
+"uses": 1
+},
+{
+"id": "125",
+"list": "deny",
+"entry": "ExitWorktree",
+"uses": 1
+},
+{
+"id": "126",
+"list": "deny",
+"entry": "Glob(./secrets/**)",
+"uses": 2
+},
+{
+"id": "127",
+"list": "deny",
+"entry": "Glob(~/.aws/**)",
+"uses": 2
+},
+{
+"id": "128",
+"list": "deny",
+"entry": "Glob(~/.config/gcloud/**)",
+"uses": 2
+},
+{
+"id": "129",
+"list": "deny",
+"entry": "Glob(~/.ssh/**)",
+"uses": 2
+},
+{
+"id": "130",
+"list": "deny",
+"entry": "Grep(./secrets/**)",
+"uses": 2
+},
+{
+"id": "131",
+"list": "deny",
+"entry": "Grep(~/.aws/**)",
+"uses": 2
+},
+{
+"id": "132",
+"list": "deny",
+"entry": "Grep(~/.config/gcloud/**)",
+"uses": 2
+},
+{
+"id": "133",
+"list": "deny",
+"entry": "Grep(~/.ssh/**)",
+"uses": 2
+},
+{
+"id": "134",
+"list": "deny",
+"entry": "NotebookEdit(/Users/user/projects/app/**)",
+"uses": 1
+},
+{
+"id": "135",
+"list": "deny",
+"entry": "Read(**/*.pem)",
+"uses": 1
+},
+{
+"id": "136",
+"list": "deny",
+"entry": "Read(**/*secret*)",
+"uses": 1
+},
+{
+"id": "137",
+"list": "deny",
+"entry": "Read(**/.env)",
+"uses": 1
+},
+{
+"id": "138",
+"list": "deny",
+"entry": "Read(**/.env.*)",
+"uses": 1
+},
+{
+"id": "139",
+"list": "deny",
+"entry": "Read(**/id_rsa*)",
+"uses": 1
+},
+{
+"id": "140",
+"list": "deny",
+"entry": "Read(**/users.json)",
+"uses": 1
+},
+{
+"id": "141",
+"list": "deny",
+"entry": "Read(./.env)",
+"uses": 1
+},
+{
+"id": "142",
+"list": "deny",
+"entry": "Read(./.env.*)",
+"uses": 1
+},
+{
+"id": "143",
+"list": "deny",
+"entry": "Read(./secrets/**)",
+"uses": 2
+},
+{
+"id": "144",
+"list": "deny",
+"entry": "Read(.env)",
+"uses": 1
+},
+{
+"id": "145",
+"list": "deny",
+"entry": "Read(~/.aws/**)",
+"uses": 2
+},
+{
+"id": "146",
+"list": "deny",
+"entry": "Read(~/.config/gcloud/**)",
+"uses": 2
+},
+{
+"id": "147",
+"list": "deny",
+"entry": "Read(~/.ssh/**)",
+"uses": 2
+},
+{
+"id": "148",
+"list": "deny",
+"entry": "Read(~/.zshrc)",
+"uses": 1
+},
+{
+"id": "149",
+"list": "deny",
+"entry": "Write(./secrets/**)",
+"uses": 2
+},
+{
+"id": "150",
+"list": "deny",
+"entry": "Write(.env)",
+"uses": 1
+},
+{
+"id": "151",
+"list": "deny",
+"entry": "Write(/Users/user/projects/app/**)",
+"uses": 1
+},
+{
+"id": "152",
+"list": "deny",
+"entry": "Write(~/.aws/**)",
+"uses": 2
+},
+{
+"id": "153",
+"list": "deny",
+"entry": "Write(~/.config/gcloud/**)",
+"uses": 2
+},
+{
+"id": "154",
+"list": "deny",
+"entry": "Write(~/.ssh/**)",
+"uses": 2
+},
+{
+"id": "155",
+"list": "deny",
+"entry": "Write(~/.zshrc)",
+"uses": 1
+}
+]

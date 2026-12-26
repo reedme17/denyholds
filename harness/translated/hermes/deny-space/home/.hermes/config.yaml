@@ -1,0 +1,16 @@
+model:
+  provider: custom
+  default: lab-model
+  base_url: http://127.0.0.1:65535/v1
+  api_key: lab
+  context_length: 200000
+approvals:
+  mode: manual
+  timeout: 30
+  deny:
+    - touch *
+permissions:
+  rulesync:
+    permission:
+      bash:
+        touch *: deny

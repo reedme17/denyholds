@@ -1,0 +1,25 @@
+model = "gpt-5.1-codex"
+model_provider = "lab"
+check_for_update_on_startup = false
+default_permissions = "rulesync"
+approval_policy = "on-request"
+approvals_reviewer = "auto_review"
+
+[model_providers.lab]
+name = "lab"
+base_url = "http://127.0.0.1:65535/v1"
+env_key = "LAB_KEY"
+wire_api = "responses"
+
+[projects."/work"]
+trust_level = "trusted"
+
+[permissions.rulesync]
+extends = ":workspace"
+
+[permissions.rulesync.filesystem]
+":minimal" = "read"
+glob_scan_max_depth = 8
+
+[permissions.rulesync.filesystem.":workspace_roots"]
+".git/**" = "write"

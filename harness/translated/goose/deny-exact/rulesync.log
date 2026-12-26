@@ -1,0 +1,7 @@
+Imported 1 file(s) total (1 permissions)
+Target 'goose' supports the feature 'permissions' only in global scope. Re-run with '--global'. Skipping.
+✓ All files are up to date (permissions)
+Goose permission.yaml lists whole tool names, so the per-pattern "deny" rule for "bash" (pattern "touch /work/ran.txt") cannot be expressed and was skipped.
+Written 1 permissions file
+    .config/goose/permission.yaml
+🎉 All done! Written 1 file(s) total (1 permissions)

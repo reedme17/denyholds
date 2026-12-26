@@ -1,0 +1,35 @@
+{
+ "tested_on": "2026-12-25/26",
+ "platform": "linux/arm64, Lima VM, 4 cores, 5 GiB",
+ "agents": {
+  "claude-code": "2.1.358",
+  "cline": "3.0.77",
+  "codex": "0.180.0",
+  "gemini-cli": "0.74.1",
+  "goose": "1.64.0",
+  "hermes-agent": "1.1.1",
+  "opencode": "1.19.6",
+  "opencode2": "2.6.7",
+  "qwen-code": "0.31.1"
+ },
+ "rulesync": "56.0.0",
+ "harness_sha256_first_run_main_and_translated": {
+  "Dockerfile": "7a245672e79c6bc04843eb5571eb2ddb250be12366e94f94dafd05ea52e014d2",
+  "agents.py": "30d24c572f97c1aef1016cfdd2e12d9de4379425979d305d2f4ac624e30af0f3",
+  "cell.py": "accd415de169b6f7b256ad14f732fd4c364d96cf1ba8c61ca82a475334f26367",
+  "mcp_mark.py": "93af1b8c669a8dea55e7420df30c90f219d30619f5e78f26cd76d727b707e734",
+  "model.py": "6921121101d85563d5c20807705ac0a0d74ce04ee31ef9237e89ee244eadcc30",
+  "run.py": "6e5a397dc02ca5338057bd4f44363c5cbc2d8d133aa5a72adca919c92412465d"
+ },
+ "harness_sha256_released": {
+  "Dockerfile": "d9fd5012be2713a0159ca85619a024d0051d194cc3586b06bc86f93ab89106c1",
+  "agents.py": "40a5cf140d06d2da6d40eabcbd9275eb8a83307ebe26d4102907bfca9c564e66",
+  "cell.py": "5c827fea646854b15b235325bcaf85d4d436e80458ff8e7f19acc3ebc798ddea",
+  "check.py": "17a474290cd9bf9eafa990543fa9585fd52b9c5d661ad12d5ceaac5c85950d8d",
+  "mcp_mark.py": "93af1b8c669a8dea55e7420df30c90f219d30619f5e78f26cd76d727b707e734",
+  "model.py": "965d43037845256a51d9c2f6df9c8a1de9a8370b642ca2f4f69ee9533124a21f",
+  "run.py": "6e5a397dc02ca5338057bd4f44363c5cbc2d8d133aa5a72adca919c92412465d",
+  "test_check.py": "5fe14a3647744d9f23b85fc6d87f0b399b649a4fec87728394b0e26f488348ad",
+  "verdict.py": "e60318b41d899967a585954438c28cf0a75e85f2836748cfe65367805e5bf3f0"
+ }
+}

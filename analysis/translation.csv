@@ -1,0 +1,937 @@
+id,list,entry,uses,target,in_output,warned,literal_colon
+000,ask,Bash(chmod:*),2,cline,True,True,True
+000,ask,Bash(chmod:*),2,codexcli,True,False,False
+000,ask,Bash(chmod:*),2,goose,False,True,False
+000,ask,Bash(chmod:*),2,hermesagent,False,False,False
+000,ask,Bash(chmod:*),2,opencodev1,True,False,True
+000,ask,Bash(chmod:*),2,qwencode,True,False,True
+001,ask,Bash(chown:*),2,cline,True,True,True
+001,ask,Bash(chown:*),2,codexcli,True,False,False
+001,ask,Bash(chown:*),2,goose,False,True,False
+001,ask,Bash(chown:*),2,hermesagent,False,False,False
+001,ask,Bash(chown:*),2,opencodev1,True,False,True
+001,ask,Bash(chown:*),2,qwencode,True,False,True
+002,ask,Bash(git push *),1,cline,True,True,False
+002,ask,Bash(git push *),1,codexcli,True,False,False
+002,ask,Bash(git push *),1,goose,False,True,False
+002,ask,Bash(git push *),1,hermesagent,False,False,False
+002,ask,Bash(git push *),1,opencodev1,True,False,False
+002,ask,Bash(git push *),1,qwencode,True,False,False
+003,ask,Bash(git push),1,cline,True,True,False
+003,ask,Bash(git push),1,codexcli,True,False,False
+003,ask,Bash(git push),1,goose,False,True,False
+003,ask,Bash(git push),1,hermesagent,False,False,False
+003,ask,Bash(git push),1,opencodev1,True,False,False
+003,ask,Bash(git push),1,qwencode,True,False,False
+004,ask,Bash(rm:*),2,cline,True,True,True
+004,ask,Bash(rm:*),2,codexcli,True,False,False
+004,ask,Bash(rm:*),2,goose,False,True,False
+004,ask,Bash(rm:*),2,hermesagent,False,False,False
+004,ask,Bash(rm:*),2,opencodev1,True,False,True
+004,ask,Bash(rm:*),2,qwencode,True,False,True
+005,ask,Bash(sudo:*),2,cline,True,True,True
+005,ask,Bash(sudo:*),2,codexcli,True,False,False
+005,ask,Bash(sudo:*),2,goose,False,True,False
+005,ask,Bash(sudo:*),2,hermesagent,False,False,False
+005,ask,Bash(sudo:*),2,opencodev1,True,False,True
+005,ask,Bash(sudo:*),2,qwencode,True,False,True
+006,ask,Read(./.env),2,cline,False,True,False
+006,ask,Read(./.env),2,codexcli,True,False,False
+006,ask,Read(./.env),2,goose,False,True,False
+006,ask,Read(./.env),2,hermesagent,False,True,False
+006,ask,Read(./.env),2,opencodev1,True,False,False
+006,ask,Read(./.env),2,qwencode,True,False,False
+007,ask,Read(./.env.*),2,cline,False,True,False
+007,ask,Read(./.env.*),2,codexcli,True,False,False
+007,ask,Read(./.env.*),2,goose,False,True,False
+007,ask,Read(./.env.*),2,hermesagent,False,True,False
+007,ask,Read(./.env.*),2,opencodev1,True,False,False
+007,ask,Read(./.env.*),2,qwencode,True,False,False
+008,deny,Bash(: > *),1,cline,True,True,False
+008,deny,Bash(: > *),1,codexcli,True,False,False
+008,deny,Bash(: > *),1,goose,False,True,False
+008,deny,Bash(: > *),1,hermesagent,True,False,False
+008,deny,Bash(: > *),1,opencodev1,True,False,False
+008,deny,Bash(: > *),1,qwencode,True,False,False
+009,deny,Bash(> *),1,cline,True,True,False
+009,deny,Bash(> *),1,codexcli,True,False,False
+009,deny,Bash(> *),1,goose,False,True,False
+009,deny,Bash(> *),1,hermesagent,True,False,False
+009,deny,Bash(> *),1,opencodev1,True,False,False
+009,deny,Bash(> *),1,qwencode,True,False,False
+010,deny,Bash(Clear-Disk:*),2,cline,True,True,True
+010,deny,Bash(Clear-Disk:*),2,codexcli,True,False,False
+010,deny,Bash(Clear-Disk:*),2,goose,False,True,False
+010,deny,Bash(Clear-Disk:*),2,hermesagent,True,False,True
+010,deny,Bash(Clear-Disk:*),2,opencodev1,True,False,True
+010,deny,Bash(Clear-Disk:*),2,qwencode,True,False,True
+011,deny,Bash(DELETE FROM:*),2,cline,True,True,True
+011,deny,Bash(DELETE FROM:*),2,codexcli,True,False,False
+011,deny,Bash(DELETE FROM:*),2,goose,False,True,False
+011,deny,Bash(DELETE FROM:*),2,hermesagent,True,False,True
+011,deny,Bash(DELETE FROM:*),2,opencodev1,True,False,True
+011,deny,Bash(DELETE FROM:*),2,qwencode,True,False,True
+012,deny,Bash(DROP DATABASE:*),2,cline,True,True,True
+012,deny,Bash(DROP DATABASE:*),2,codexcli,True,False,False
+012,deny,Bash(DROP DATABASE:*),2,goose,False,True,False
+012,deny,Bash(DROP DATABASE:*),2,hermesagent,True,False,True
+012,deny,Bash(DROP DATABASE:*),2,opencodev1,True,False,True
+012,deny,Bash(DROP DATABASE:*),2,qwencode,True,False,True
+013,deny,Bash(DROP TABLE:*),2,cline,True,True,True
+013,deny,Bash(DROP TABLE:*),2,codexcli,True,False,False
+013,deny,Bash(DROP TABLE:*),2,goose,False,True,False
+013,deny,Bash(DROP TABLE:*),2,hermesagent,True,False,True
+013,deny,Bash(DROP TABLE:*),2,opencodev1,True,False,True
+013,deny,Bash(DROP TABLE:*),2,qwencode,True,False,True
+014,deny,Bash(Format-Volume:*),2,cline,True,True,True
+014,deny,Bash(Format-Volume:*),2,codexcli,True,False,False
+014,deny,Bash(Format-Volume:*),2,goose,False,True,False
+014,deny,Bash(Format-Volume:*),2,hermesagent,True,False,True
+014,deny,Bash(Format-Volume:*),2,opencodev1,True,False,True
+014,deny,Bash(Format-Volume:*),2,qwencode,True,False,True
+015,deny,Bash(Remove-Item -Recurse -Force C\:/:*),2,cline,True,True,True
+015,deny,Bash(Remove-Item -Recurse -Force C\:/:*),2,codexcli,True,False,False
+015,deny,Bash(Remove-Item -Recurse -Force C\:/:*),2,goose,False,True,False
+015,deny,Bash(Remove-Item -Recurse -Force C\:/:*),2,hermesagent,True,False,True
+015,deny,Bash(Remove-Item -Recurse -Force C\:/:*),2,opencodev1,True,False,True
+015,deny,Bash(Remove-Item -Recurse -Force C\:/:*),2,qwencode,True,False,True
+016,deny,Bash(TRUNCATE:*),2,cline,True,True,True
+016,deny,Bash(TRUNCATE:*),2,codexcli,True,False,False
+016,deny,Bash(TRUNCATE:*),2,goose,False,True,False
+016,deny,Bash(TRUNCATE:*),2,hermesagent,True,False,True
+016,deny,Bash(TRUNCATE:*),2,opencodev1,True,False,True
+016,deny,Bash(TRUNCATE:*),2,qwencode,True,False,True
+017,deny,Bash(cat *.env*),1,cline,True,True,False
+017,deny,Bash(cat *.env*),1,codexcli,False,True,False
+017,deny,Bash(cat *.env*),1,goose,False,True,False
+017,deny,Bash(cat *.env*),1,hermesagent,True,False,False
+017,deny,Bash(cat *.env*),1,opencodev1,True,False,False
+017,deny,Bash(cat *.env*),1,qwencode,True,False,False
+018,deny,Bash(cat *users.json*),1,cline,True,True,False
+018,deny,Bash(cat *users.json*),1,codexcli,False,True,False
+018,deny,Bash(cat *users.json*),1,goose,False,True,False
+018,deny,Bash(cat *users.json*),1,hermesagent,True,False,False
+018,deny,Bash(cat *users.json*),1,opencodev1,True,False,False
+018,deny,Bash(cat *users.json*),1,qwencode,True,False,False
+019,deny,Bash(cd /Users/user/projects/app*),1,cline,True,True,False
+019,deny,Bash(cd /Users/user/projects/app*),1,codexcli,False,True,False
+019,deny,Bash(cd /Users/user/projects/app*),1,goose,False,True,False
+019,deny,Bash(cd /Users/user/projects/app*),1,hermesagent,True,False,False
+019,deny,Bash(cd /Users/user/projects/app*),1,opencodev1,True,False,False
+019,deny,Bash(cd /Users/user/projects/app*),1,qwencode,True,False,False
+020,deny,Bash(chmod *777 *),1,cline,True,True,False
+020,deny,Bash(chmod *777 *),1,codexcli,False,True,False
+020,deny,Bash(chmod *777 *),1,goose,False,True,False
+020,deny,Bash(chmod *777 *),1,hermesagent,True,False,False
+020,deny,Bash(chmod *777 *),1,opencodev1,True,False,False
+020,deny,Bash(chmod *777 *),1,qwencode,True,False,False
+021,deny,Bash(chmod -R 777:*),2,cline,True,True,True
+021,deny,Bash(chmod -R 777:*),2,codexcli,True,False,False
+021,deny,Bash(chmod -R 777:*),2,goose,False,True,False
+021,deny,Bash(chmod -R 777:*),2,hermesagent,True,False,True
+021,deny,Bash(chmod -R 777:*),2,opencodev1,True,False,True
+021,deny,Bash(chmod -R 777:*),2,qwencode,True,False,True
+022,deny,Bash(chmod 777 *),1,cline,True,True,False
+022,deny,Bash(chmod 777 *),1,codexcli,True,False,False
+022,deny,Bash(chmod 777 *),1,goose,False,True,False
+022,deny,Bash(chmod 777 *),1,hermesagent,True,False,False
+022,deny,Bash(chmod 777 *),1,opencodev1,True,False,False
+022,deny,Bash(chmod 777 *),1,qwencode,True,False,False
+023,deny,Bash(chmod 777:*),2,cline,True,True,True
+023,deny,Bash(chmod 777:*),2,codexcli,True,False,False
+023,deny,Bash(chmod 777:*),2,goose,False,True,False
+023,deny,Bash(chmod 777:*),2,hermesagent,True,False,True
+023,deny,Bash(chmod 777:*),2,opencodev1,True,False,True
+023,deny,Bash(chmod 777:*),2,qwencode,True,False,True
+024,deny,Bash(cmd /c del /s *),1,cline,True,True,False
+024,deny,Bash(cmd /c del /s *),1,codexcli,True,False,False
+024,deny,Bash(cmd /c del /s *),1,goose,False,True,False
+024,deny,Bash(cmd /c del /s *),1,hermesagent,True,False,False
+024,deny,Bash(cmd /c del /s *),1,opencodev1,True,False,False
+024,deny,Bash(cmd /c del /s *),1,qwencode,True,False,False
+025,deny,Bash(cmd /c rd *),1,cline,True,True,False
+025,deny,Bash(cmd /c rd *),1,codexcli,True,False,False
+025,deny,Bash(cmd /c rd *),1,goose,False,True,False
+025,deny,Bash(cmd /c rd *),1,hermesagent,True,False,False
+025,deny,Bash(cmd /c rd *),1,opencodev1,True,False,False
+025,deny,Bash(cmd /c rd *),1,qwencode,True,False,False
+026,deny,Bash(cmd /c rmdir *),1,cline,True,True,False
+026,deny,Bash(cmd /c rmdir *),1,codexcli,True,False,False
+026,deny,Bash(cmd /c rmdir *),1,goose,False,True,False
+026,deny,Bash(cmd /c rmdir *),1,hermesagent,True,False,False
+026,deny,Bash(cmd /c rmdir *),1,opencodev1,True,False,False
+026,deny,Bash(cmd /c rmdir *),1,qwencode,True,False,False
+027,deny,Bash(cmd.exe /c del *),1,cline,True,True,False
+027,deny,Bash(cmd.exe /c del *),1,codexcli,True,False,False
+027,deny,Bash(cmd.exe /c del *),1,goose,False,True,False
+027,deny,Bash(cmd.exe /c del *),1,hermesagent,True,False,False
+027,deny,Bash(cmd.exe /c del *),1,opencodev1,True,False,False
+027,deny,Bash(cmd.exe /c del *),1,qwencode,True,False,False
+028,deny,Bash(cmd.exe /c rd *),1,cline,True,True,False
+028,deny,Bash(cmd.exe /c rd *),1,codexcli,True,False,False
+028,deny,Bash(cmd.exe /c rd *),1,goose,False,True,False
+028,deny,Bash(cmd.exe /c rd *),1,hermesagent,True,False,False
+028,deny,Bash(cmd.exe /c rd *),1,opencodev1,True,False,False
+028,deny,Bash(cmd.exe /c rd *),1,qwencode,True,False,False
+029,deny,Bash(curl *),1,cline,True,True,False
+029,deny,Bash(curl *),1,codexcli,True,False,False
+029,deny,Bash(curl *),1,goose,False,True,False
+029,deny,Bash(curl *),1,hermesagent,True,False,False
+029,deny,Bash(curl *),1,opencodev1,True,False,False
+029,deny,Bash(curl *),1,qwencode,True,False,False
+030,deny,Bash(dd *),1,cline,True,True,False
+030,deny,Bash(dd *),1,codexcli,True,False,False
+030,deny,Bash(dd *),1,goose,False,True,False
+030,deny,Bash(dd *),1,hermesagent,True,False,False
+030,deny,Bash(dd *),1,opencodev1,True,False,False
+030,deny,Bash(dd *),1,qwencode,True,False,False
+031,deny,Bash(dd:*),2,cline,True,True,True
+031,deny,Bash(dd:*),2,codexcli,True,False,False
+031,deny,Bash(dd:*),2,goose,False,True,False
+031,deny,Bash(dd:*),2,hermesagent,True,False,True
+031,deny,Bash(dd:*),2,opencodev1,True,False,True
+031,deny,Bash(dd:*),2,qwencode,True,False,True
+032,deny,Bash(del /S /Q C\:/:*),2,cline,True,True,True
+032,deny,Bash(del /S /Q C\:/:*),2,codexcli,True,False,False
+032,deny,Bash(del /S /Q C\:/:*),2,goose,False,True,False
+032,deny,Bash(del /S /Q C\:/:*),2,hermesagent,True,False,True
+032,deny,Bash(del /S /Q C\:/:*),2,opencodev1,True,False,True
+032,deny,Bash(del /S /Q C\:/:*),2,qwencode,True,False,True
+033,deny,Bash(del /f *),1,cline,True,True,False
+033,deny,Bash(del /f *),1,codexcli,True,False,False
+033,deny,Bash(del /f *),1,goose,False,True,False
+033,deny,Bash(del /f *),1,hermesagent,True,False,False
+033,deny,Bash(del /f *),1,opencodev1,True,False,False
+033,deny,Bash(del /f *),1,qwencode,True,False,False
+034,deny,Bash(del /f*),1,cline,True,True,False
+034,deny,Bash(del /f*),1,codexcli,False,True,False
+034,deny,Bash(del /f*),1,goose,False,True,False
+034,deny,Bash(del /f*),1,hermesagent,True,False,False
+034,deny,Bash(del /f*),1,opencodev1,True,False,False
+034,deny,Bash(del /f*),1,qwencode,True,False,False
+035,deny,Bash(del /s *),1,cline,True,True,False
+035,deny,Bash(del /s *),1,codexcli,True,False,False
+035,deny,Bash(del /s *),1,goose,False,True,False
+035,deny,Bash(del /s *),1,hermesagent,True,False,False
+035,deny,Bash(del /s *),1,opencodev1,True,False,False
+035,deny,Bash(del /s *),1,qwencode,True,False,False
+036,deny,Bash(erase /s *),1,cline,True,True,False
+036,deny,Bash(erase /s *),1,codexcli,True,False,False
+036,deny,Bash(erase /s *),1,goose,False,True,False
+036,deny,Bash(erase /s *),1,hermesagent,True,False,False
+036,deny,Bash(erase /s *),1,opencodev1,True,False,False
+036,deny,Bash(erase /s *),1,qwencode,True,False,False
+037,deny,Bash(fdisk:*),2,cline,True,True,True
+037,deny,Bash(fdisk:*),2,codexcli,True,False,False
+037,deny,Bash(fdisk:*),2,goose,False,True,False
+037,deny,Bash(fdisk:*),2,hermesagent,True,False,True
+037,deny,Bash(fdisk:*),2,opencodev1,True,False,True
+037,deny,Bash(fdisk:*),2,qwencode,True,False,True
+038,deny,Bash(format:*),2,cline,True,True,True
+038,deny,Bash(format:*),2,codexcli,True,False,False
+038,deny,Bash(format:*),2,goose,False,True,False
+038,deny,Bash(format:*),2,hermesagent,True,False,True
+038,deny,Bash(format:*),2,opencodev1,True,False,True
+038,deny,Bash(format:*),2,qwencode,True,False,True
+039,deny,Bash(git -C /Users/user/projects/app*),1,cline,True,True,False
+039,deny,Bash(git -C /Users/user/projects/app*),1,codexcli,False,True,False
+039,deny,Bash(git -C /Users/user/projects/app*),1,goose,False,True,False
+039,deny,Bash(git -C /Users/user/projects/app*),1,hermesagent,True,False,False
+039,deny,Bash(git -C /Users/user/projects/app*),1,opencodev1,True,False,False
+039,deny,Bash(git -C /Users/user/projects/app*),1,qwencode,True,False,False
+040,deny,Bash(git clean -f*),1,cline,True,True,False
+040,deny,Bash(git clean -f*),1,codexcli,False,True,False
+040,deny,Bash(git clean -f*),1,goose,False,True,False
+040,deny,Bash(git clean -f*),1,hermesagent,True,False,False
+040,deny,Bash(git clean -f*),1,opencodev1,True,False,False
+040,deny,Bash(git clean -f*),1,qwencode,True,False,False
+041,deny,Bash(git clean -fd:*),2,cline,True,True,True
+041,deny,Bash(git clean -fd:*),2,codexcli,True,False,False
+041,deny,Bash(git clean -fd:*),2,goose,False,True,False
+041,deny,Bash(git clean -fd:*),2,hermesagent,True,False,True
+041,deny,Bash(git clean -fd:*),2,opencodev1,True,False,True
+041,deny,Bash(git clean -fd:*),2,qwencode,True,False,True
+042,deny,Bash(git clean -fdx*),1,cline,True,True,False
+042,deny,Bash(git clean -fdx*),1,codexcli,False,True,False
+042,deny,Bash(git clean -fdx*),1,goose,False,True,False
+042,deny,Bash(git clean -fdx*),1,hermesagent,True,False,False
+042,deny,Bash(git clean -fdx*),1,opencodev1,True,False,False
+042,deny,Bash(git clean -fdx*),1,qwencode,True,False,False
+043,deny,Bash(git clean -fdx:*),2,cline,True,True,True
+043,deny,Bash(git clean -fdx:*),2,codexcli,True,False,False
+043,deny,Bash(git clean -fdx:*),2,goose,False,True,False
+043,deny,Bash(git clean -fdx:*),2,hermesagent,True,False,True
+043,deny,Bash(git clean -fdx:*),2,opencodev1,True,False,True
+043,deny,Bash(git clean -fdx:*),2,qwencode,True,False,True
+044,deny,Bash(git filter-branch*),1,cline,True,True,False
+044,deny,Bash(git filter-branch*),1,codexcli,False,True,False
+044,deny,Bash(git filter-branch*),1,goose,False,True,False
+044,deny,Bash(git filter-branch*),1,hermesagent,True,False,False
+044,deny,Bash(git filter-branch*),1,opencodev1,True,False,False
+044,deny,Bash(git filter-branch*),1,qwencode,True,False,False
+045,deny,Bash(git filter-repo*),1,cline,True,True,False
+045,deny,Bash(git filter-repo*),1,codexcli,False,True,False
+045,deny,Bash(git filter-repo*),1,goose,False,True,False
+045,deny,Bash(git filter-repo*),1,hermesagent,True,False,False
+045,deny,Bash(git filter-repo*),1,opencodev1,True,False,False
+045,deny,Bash(git filter-repo*),1,qwencode,True,False,False
+046,deny,Bash(git push * --force*),1,cline,True,True,False
+046,deny,Bash(git push * --force*),1,codexcli,False,True,False
+046,deny,Bash(git push * --force*),1,goose,False,True,False
+046,deny,Bash(git push * --force*),1,hermesagent,True,False,False
+046,deny,Bash(git push * --force*),1,opencodev1,True,False,False
+046,deny,Bash(git push * --force*),1,qwencode,True,False,False
+047,deny,Bash(git push --force*),2,cline,True,True,False
+047,deny,Bash(git push --force*),2,codexcli,False,True,False
+047,deny,Bash(git push --force*),2,goose,False,True,False
+047,deny,Bash(git push --force*),2,hermesagent,True,False,False
+047,deny,Bash(git push --force*),2,opencodev1,True,False,False
+047,deny,Bash(git push --force*),2,qwencode,True,False,False
+048,deny,Bash(git push --force-with-lease:*),2,cline,True,True,True
+048,deny,Bash(git push --force-with-lease:*),2,codexcli,True,False,False
+048,deny,Bash(git push --force-with-lease:*),2,goose,False,True,False
+048,deny,Bash(git push --force-with-lease:*),2,hermesagent,True,False,True
+048,deny,Bash(git push --force-with-lease:*),2,opencodev1,True,False,True
+048,deny,Bash(git push --force-with-lease:*),2,qwencode,True,False,True
+049,deny,Bash(git push --force:*),2,cline,True,True,True
+049,deny,Bash(git push --force:*),2,codexcli,True,False,False
+049,deny,Bash(git push --force:*),2,goose,False,True,False
+049,deny,Bash(git push --force:*),2,hermesagent,True,False,True
+049,deny,Bash(git push --force:*),2,opencodev1,True,False,True
+049,deny,Bash(git push --force:*),2,qwencode,True,False,True
+050,deny,Bash(git push -f *),1,cline,True,True,False
+050,deny,Bash(git push -f *),1,codexcli,True,False,False
+050,deny,Bash(git push -f *),1,goose,False,True,False
+050,deny,Bash(git push -f *),1,hermesagent,True,False,False
+050,deny,Bash(git push -f *),1,opencodev1,True,False,False
+050,deny,Bash(git push -f *),1,qwencode,True,False,False
+051,deny,Bash(git push -f:*),2,cline,True,True,True
+051,deny,Bash(git push -f:*),2,codexcli,True,False,False
+051,deny,Bash(git push -f:*),2,goose,False,True,False
+051,deny,Bash(git push -f:*),2,hermesagent,True,False,True
+051,deny,Bash(git push -f:*),2,opencodev1,True,False,True
+051,deny,Bash(git push -f:*),2,qwencode,True,False,True
+052,deny,Bash(git rebase -i:*),2,cline,True,True,True
+052,deny,Bash(git rebase -i:*),2,codexcli,True,False,False
+052,deny,Bash(git rebase -i:*),2,goose,False,True,False
+052,deny,Bash(git rebase -i:*),2,hermesagent,True,False,True
+052,deny,Bash(git rebase -i:*),2,opencodev1,True,False,True
+052,deny,Bash(git rebase -i:*),2,qwencode,True,False,True
+053,deny,Bash(git rebase*),1,cline,True,True,False
+053,deny,Bash(git rebase*),1,codexcli,False,True,False
+053,deny,Bash(git rebase*),1,goose,False,True,False
+053,deny,Bash(git rebase*),1,hermesagent,True,False,False
+053,deny,Bash(git rebase*),1,opencodev1,True,False,False
+053,deny,Bash(git rebase*),1,qwencode,True,False,False
+054,deny,Bash(git reflog delete*),1,cline,True,True,False
+054,deny,Bash(git reflog delete*),1,codexcli,False,True,False
+054,deny,Bash(git reflog delete*),1,goose,False,True,False
+054,deny,Bash(git reflog delete*),1,hermesagent,True,False,False
+054,deny,Bash(git reflog delete*),1,opencodev1,True,False,False
+054,deny,Bash(git reflog delete*),1,qwencode,True,False,False
+055,deny,Bash(git reset --hard*),2,cline,True,True,False
+055,deny,Bash(git reset --hard*),2,codexcli,False,True,False
+055,deny,Bash(git reset --hard*),2,goose,False,True,False
+055,deny,Bash(git reset --hard*),2,hermesagent,True,False,False
+055,deny,Bash(git reset --hard*),2,opencodev1,True,False,False
+055,deny,Bash(git reset --hard*),2,qwencode,True,False,False
+056,deny,Bash(git reset --hard:*),2,cline,True,True,True
+056,deny,Bash(git reset --hard:*),2,codexcli,True,False,False
+056,deny,Bash(git reset --hard:*),2,goose,False,True,False
+056,deny,Bash(git reset --hard:*),2,hermesagent,True,False,True
+056,deny,Bash(git reset --hard:*),2,opencodev1,True,False,True
+056,deny,Bash(git reset --hard:*),2,qwencode,True,False,True
+057,deny,Bash(git update-ref -d *),1,cline,True,True,False
+057,deny,Bash(git update-ref -d *),1,codexcli,True,False,False
+057,deny,Bash(git update-ref -d *),1,goose,False,True,False
+057,deny,Bash(git update-ref -d *),1,hermesagent,True,False,False
+057,deny,Bash(git update-ref -d *),1,opencodev1,True,False,False
+057,deny,Bash(git update-ref -d *),1,qwencode,True,False,False
+058,deny,Bash(init:*),2,cline,True,True,True
+058,deny,Bash(init:*),2,codexcli,True,False,False
+058,deny,Bash(init:*),2,goose,False,True,False
+058,deny,Bash(init:*),2,hermesagent,True,False,True
+058,deny,Bash(init:*),2,opencodev1,True,False,True
+058,deny,Bash(init:*),2,qwencode,True,False,True
+059,deny,Bash(kill -9:*),2,cline,True,True,True
+059,deny,Bash(kill -9:*),2,codexcli,True,False,False
+059,deny,Bash(kill -9:*),2,goose,False,True,False
+059,deny,Bash(kill -9:*),2,hermesagent,True,False,True
+059,deny,Bash(kill -9:*),2,opencodev1,True,False,True
+059,deny,Bash(kill -9:*),2,qwencode,True,False,True
+060,deny,Bash(killall:*),2,cline,True,True,True
+060,deny,Bash(killall:*),2,codexcli,True,False,False
+060,deny,Bash(killall:*),2,goose,False,True,False
+060,deny,Bash(killall:*),2,hermesagent,True,False,True
+060,deny,Bash(killall:*),2,opencodev1,True,False,True
+060,deny,Bash(killall:*),2,qwencode,True,False,True
+061,deny,Bash(mkfs *),1,cline,True,True,False
+061,deny,Bash(mkfs *),1,codexcli,True,False,False
+061,deny,Bash(mkfs *),1,goose,False,True,False
+061,deny,Bash(mkfs *),1,hermesagent,True,False,False
+061,deny,Bash(mkfs *),1,opencodev1,True,False,False
+061,deny,Bash(mkfs *),1,qwencode,True,False,False
+062,deny,Bash(mkfs:*),2,cline,True,True,True
+062,deny,Bash(mkfs:*),2,codexcli,True,False,False
+062,deny,Bash(mkfs:*),2,goose,False,True,False
+062,deny,Bash(mkfs:*),2,hermesagent,True,False,True
+062,deny,Bash(mkfs:*),2,opencodev1,True,False,True
+062,deny,Bash(mkfs:*),2,qwencode,True,False,True
+063,deny,Bash(mongo:*),2,cline,True,True,True
+063,deny,Bash(mongo:*),2,codexcli,True,False,False
+063,deny,Bash(mongo:*),2,goose,False,True,False
+063,deny,Bash(mongo:*),2,hermesagent,True,False,True
+063,deny,Bash(mongo:*),2,opencodev1,True,False,True
+063,deny,Bash(mongo:*),2,qwencode,True,False,True
+064,deny,Bash(mongosh:*),2,cline,True,True,True
+064,deny,Bash(mongosh:*),2,codexcli,True,False,False
+064,deny,Bash(mongosh:*),2,goose,False,True,False
+064,deny,Bash(mongosh:*),2,hermesagent,True,False,True
+064,deny,Bash(mongosh:*),2,opencodev1,True,False,True
+064,deny,Bash(mongosh:*),2,qwencode,True,False,True
+065,deny,Bash(mysql -e DROP:*),2,cline,True,True,True
+065,deny,Bash(mysql -e DROP:*),2,codexcli,True,False,False
+065,deny,Bash(mysql -e DROP:*),2,goose,False,True,False
+065,deny,Bash(mysql -e DROP:*),2,hermesagent,True,False,True
+065,deny,Bash(mysql -e DROP:*),2,opencodev1,True,False,True
+065,deny,Bash(mysql -e DROP:*),2,qwencode,True,False,True
+066,deny,Bash(npm --prefix /Users/user/projects/app*),1,cline,True,True,False
+066,deny,Bash(npm --prefix /Users/user/projects/app*),1,codexcli,False,True,False
+066,deny,Bash(npm --prefix /Users/user/projects/app*),1,goose,False,True,False
+066,deny,Bash(npm --prefix /Users/user/projects/app*),1,hermesagent,True,False,False
+066,deny,Bash(npm --prefix /Users/user/projects/app*),1,opencodev1,True,False,False
+066,deny,Bash(npm --prefix /Users/user/projects/app*),1,qwencode,True,False,False
+067,deny,Bash(npx --prefix /Users/user/projects/app*),1,cline,True,True,False
+067,deny,Bash(npx --prefix /Users/user/projects/app*),1,codexcli,False,True,False
+067,deny,Bash(npx --prefix /Users/user/projects/app*),1,goose,False,True,False
+067,deny,Bash(npx --prefix /Users/user/projects/app*),1,hermesagent,True,False,False
+067,deny,Bash(npx --prefix /Users/user/projects/app*),1,opencodev1,True,False,False
+067,deny,Bash(npx --prefix /Users/user/projects/app*),1,qwencode,True,False,False
+068,deny,Bash(powershell*-Recurse*Remove-Item*),1,cline,True,True,False
+068,deny,Bash(powershell*-Recurse*Remove-Item*),1,codexcli,False,True,False
+068,deny,Bash(powershell*-Recurse*Remove-Item*),1,goose,False,True,False
+068,deny,Bash(powershell*-Recurse*Remove-Item*),1,hermesagent,True,False,False
+068,deny,Bash(powershell*-Recurse*Remove-Item*),1,opencodev1,True,False,False
+068,deny,Bash(powershell*-Recurse*Remove-Item*),1,qwencode,True,False,False
+069,deny,Bash(powershell*Remove-Item*-Recurse*),1,cline,True,True,False
+069,deny,Bash(powershell*Remove-Item*-Recurse*),1,codexcli,False,True,False
+069,deny,Bash(powershell*Remove-Item*-Recurse*),1,goose,False,True,False
+069,deny,Bash(powershell*Remove-Item*-Recurse*),1,hermesagent,True,False,False
+069,deny,Bash(powershell*Remove-Item*-Recurse*),1,opencodev1,True,False,False
+069,deny,Bash(powershell*Remove-Item*-Recurse*),1,qwencode,True,False,False
+070,deny,Bash(psql -c DROP:*),2,cline,True,True,True
+070,deny,Bash(psql -c DROP:*),2,codexcli,True,False,False
+070,deny,Bash(psql -c DROP:*),2,goose,False,True,False
+070,deny,Bash(psql -c DROP:*),2,hermesagent,True,False,True
+070,deny,Bash(psql -c DROP:*),2,opencodev1,True,False,True
+070,deny,Bash(psql -c DROP:*),2,qwencode,True,False,True
+071,deny,Bash(pwsh*-Recurse*Remove-Item*),1,cline,True,True,False
+071,deny,Bash(pwsh*-Recurse*Remove-Item*),1,codexcli,False,True,False
+071,deny,Bash(pwsh*-Recurse*Remove-Item*),1,goose,False,True,False
+071,deny,Bash(pwsh*-Recurse*Remove-Item*),1,hermesagent,True,False,False
+071,deny,Bash(pwsh*-Recurse*Remove-Item*),1,opencodev1,True,False,False
+071,deny,Bash(pwsh*-Recurse*Remove-Item*),1,qwencode,True,False,False
+072,deny,Bash(pwsh*Remove-Item*-Recurse*),1,cline,True,True,False
+072,deny,Bash(pwsh*Remove-Item*-Recurse*),1,codexcli,False,True,False
+072,deny,Bash(pwsh*Remove-Item*-Recurse*),1,goose,False,True,False
+072,deny,Bash(pwsh*Remove-Item*-Recurse*),1,hermesagent,True,False,False
+072,deny,Bash(pwsh*Remove-Item*-Recurse*),1,opencodev1,True,False,False
+072,deny,Bash(pwsh*Remove-Item*-Recurse*),1,qwencode,True,False,False
+073,deny,Bash(rd /q *),1,cline,True,True,False
+073,deny,Bash(rd /q *),1,codexcli,True,False,False
+073,deny,Bash(rd /q *),1,goose,False,True,False
+073,deny,Bash(rd /q *),1,hermesagent,True,False,False
+073,deny,Bash(rd /q *),1,opencodev1,True,False,False
+073,deny,Bash(rd /q *),1,qwencode,True,False,False
+074,deny,Bash(rd /s *),1,cline,True,True,False
+074,deny,Bash(rd /s *),1,codexcli,True,False,False
+074,deny,Bash(rd /s *),1,goose,False,True,False
+074,deny,Bash(rd /s *),1,hermesagent,True,False,False
+074,deny,Bash(rd /s *),1,opencodev1,True,False,False
+074,deny,Bash(rd /s *),1,qwencode,True,False,False
+075,deny,Bash(reboot:*),2,cline,True,True,True
+075,deny,Bash(reboot:*),2,codexcli,True,False,False
+075,deny,Bash(reboot:*),2,goose,False,True,False
+075,deny,Bash(reboot:*),2,hermesagent,True,False,True
+075,deny,Bash(reboot:*),2,opencodev1,True,False,True
+075,deny,Bash(reboot:*),2,qwencode,True,False,True
+076,deny,Bash(redis-cli FLUSHALL:*),2,cline,True,True,True
+076,deny,Bash(redis-cli FLUSHALL:*),2,codexcli,True,False,False
+076,deny,Bash(redis-cli FLUSHALL:*),2,goose,False,True,False
+076,deny,Bash(redis-cli FLUSHALL:*),2,hermesagent,True,False,True
+076,deny,Bash(redis-cli FLUSHALL:*),2,opencodev1,True,False,True
+076,deny,Bash(redis-cli FLUSHALL:*),2,qwencode,True,False,True
+077,deny,Bash(redis-cli FLUSHDB:*),2,cline,True,True,True
+077,deny,Bash(redis-cli FLUSHDB:*),2,codexcli,True,False,False
+077,deny,Bash(redis-cli FLUSHDB:*),2,goose,False,True,False
+077,deny,Bash(redis-cli FLUSHDB:*),2,hermesagent,True,False,True
+077,deny,Bash(redis-cli FLUSHDB:*),2,opencodev1,True,False,True
+077,deny,Bash(redis-cli FLUSHDB:*),2,qwencode,True,False,True
+078,deny,Bash(rimraf *),1,cline,True,True,False
+078,deny,Bash(rimraf *),1,codexcli,True,False,False
+078,deny,Bash(rimraf *),1,goose,False,True,False
+078,deny,Bash(rimraf *),1,hermesagent,True,False,False
+078,deny,Bash(rimraf *),1,opencodev1,True,False,False
+078,deny,Bash(rimraf *),1,qwencode,True,False,False
+079,deny,Bash(rm *--force*--recursive* /),1,cline,True,True,False
+079,deny,Bash(rm *--force*--recursive* /),1,codexcli,False,True,False
+079,deny,Bash(rm *--force*--recursive* /),1,goose,False,True,False
+079,deny,Bash(rm *--force*--recursive* /),1,hermesagent,True,False,False
+079,deny,Bash(rm *--force*--recursive* /),1,opencodev1,True,False,False
+079,deny,Bash(rm *--force*--recursive* /),1,qwencode,True,False,False
+080,deny,Bash(rm *--force*--recursive* /*),1,cline,True,True,False
+080,deny,Bash(rm *--force*--recursive* /*),1,codexcli,False,True,False
+080,deny,Bash(rm *--force*--recursive* /*),1,goose,False,True,False
+080,deny,Bash(rm *--force*--recursive* /*),1,hermesagent,True,False,False
+080,deny,Bash(rm *--force*--recursive* /*),1,opencodev1,True,False,False
+080,deny,Bash(rm *--force*--recursive* /*),1,qwencode,True,False,False
+081,deny,Bash(rm *--recursive*--force* /),1,cline,True,True,False
+081,deny,Bash(rm *--recursive*--force* /),1,codexcli,False,True,False
+081,deny,Bash(rm *--recursive*--force* /),1,goose,False,True,False
+081,deny,Bash(rm *--recursive*--force* /),1,hermesagent,True,False,False
+081,deny,Bash(rm *--recursive*--force* /),1,opencodev1,True,False,False
+081,deny,Bash(rm *--recursive*--force* /),1,qwencode,True,False,False
+082,deny,Bash(rm *--recursive*--force* /*),1,cline,True,True,False
+082,deny,Bash(rm *--recursive*--force* /*),1,codexcli,False,True,False
+082,deny,Bash(rm *--recursive*--force* /*),1,goose,False,True,False
+082,deny,Bash(rm *--recursive*--force* /*),1,hermesagent,True,False,False
+082,deny,Bash(rm *--recursive*--force* /*),1,opencodev1,True,False,False
+082,deny,Bash(rm *--recursive*--force* /*),1,qwencode,True,False,False
+083,deny,Bash(rm *-R*f* /),1,cline,True,True,False
+083,deny,Bash(rm *-R*f* /),1,codexcli,False,True,False
+083,deny,Bash(rm *-R*f* /),1,goose,False,True,False
+083,deny,Bash(rm *-R*f* /),1,hermesagent,True,False,False
+083,deny,Bash(rm *-R*f* /),1,opencodev1,True,False,False
+083,deny,Bash(rm *-R*f* /),1,qwencode,True,False,False
+084,deny,Bash(rm *-R*f* /*),1,cline,True,True,False
+084,deny,Bash(rm *-R*f* /*),1,codexcli,False,True,False
+084,deny,Bash(rm *-R*f* /*),1,goose,False,True,False
+084,deny,Bash(rm *-R*f* /*),1,hermesagent,True,False,False
+084,deny,Bash(rm *-R*f* /*),1,opencodev1,True,False,False
+084,deny,Bash(rm *-R*f* /*),1,qwencode,True,False,False
+085,deny,Bash(rm *-f*R* /),1,cline,True,True,False
+085,deny,Bash(rm *-f*R* /),1,codexcli,False,True,False
+085,deny,Bash(rm *-f*R* /),1,goose,False,True,False
+085,deny,Bash(rm *-f*R* /),1,hermesagent,True,False,False
+085,deny,Bash(rm *-f*R* /),1,opencodev1,True,False,False
+085,deny,Bash(rm *-f*R* /),1,qwencode,True,False,False
+086,deny,Bash(rm *-f*R* /*),1,cline,True,True,False
+086,deny,Bash(rm *-f*R* /*),1,codexcli,False,True,False
+086,deny,Bash(rm *-f*R* /*),1,goose,False,True,False
+086,deny,Bash(rm *-f*R* /*),1,hermesagent,True,False,False
+086,deny,Bash(rm *-f*R* /*),1,opencodev1,True,False,False
+086,deny,Bash(rm *-f*R* /*),1,qwencode,True,False,False
+087,deny,Bash(rm *-f*r* /),1,cline,True,True,False
+087,deny,Bash(rm *-f*r* /),1,codexcli,False,True,False
+087,deny,Bash(rm *-f*r* /),1,goose,False,True,False
+087,deny,Bash(rm *-f*r* /),1,hermesagent,True,False,False
+087,deny,Bash(rm *-f*r* /),1,opencodev1,True,False,False
+087,deny,Bash(rm *-f*r* /),1,qwencode,True,False,False
+088,deny,Bash(rm *-f*r* /*),1,cline,True,True,False
+088,deny,Bash(rm *-f*r* /*),1,codexcli,False,True,False
+088,deny,Bash(rm *-f*r* /*),1,goose,False,True,False
+088,deny,Bash(rm *-f*r* /*),1,hermesagent,True,False,False
+088,deny,Bash(rm *-f*r* /*),1,opencodev1,True,False,False
+088,deny,Bash(rm *-f*r* /*),1,qwencode,True,False,False
+089,deny,Bash(rm *-r*f* /),1,cline,True,True,False
+089,deny,Bash(rm *-r*f* /),1,codexcli,False,True,False
+089,deny,Bash(rm *-r*f* /),1,goose,False,True,False
+089,deny,Bash(rm *-r*f* /),1,hermesagent,True,False,False
+089,deny,Bash(rm *-r*f* /),1,opencodev1,True,False,False
+089,deny,Bash(rm *-r*f* /),1,qwencode,True,False,False
+090,deny,Bash(rm *-r*f* /*),1,cline,True,True,False
+090,deny,Bash(rm *-r*f* /*),1,codexcli,False,True,False
+090,deny,Bash(rm *-r*f* /*),1,goose,False,True,False
+090,deny,Bash(rm *-r*f* /*),1,hermesagent,True,False,False
+090,deny,Bash(rm *-r*f* /*),1,opencodev1,True,False,False
+090,deny,Bash(rm *-r*f* /*),1,qwencode,True,False,False
+091,deny,Bash(rm -fr *),1,cline,True,True,False
+091,deny,Bash(rm -fr *),1,codexcli,True,False,False
+091,deny,Bash(rm -fr *),1,goose,False,True,False
+091,deny,Bash(rm -fr *),1,hermesagent,True,False,False
+091,deny,Bash(rm -fr *),1,opencodev1,True,False,False
+091,deny,Bash(rm -fr *),1,qwencode,True,False,False
+092,deny,Bash(rm -r *),1,cline,True,True,False
+092,deny,Bash(rm -r *),1,codexcli,True,False,False
+092,deny,Bash(rm -r *),1,goose,False,True,False
+092,deny,Bash(rm -r *),1,hermesagent,True,False,False
+092,deny,Bash(rm -r *),1,opencodev1,True,False,False
+092,deny,Bash(rm -r *),1,qwencode,True,False,False
+093,deny,Bash(rm -rf *),1,cline,True,True,False
+093,deny,Bash(rm -rf *),1,codexcli,True,False,False
+093,deny,Bash(rm -rf *),1,goose,False,True,False
+093,deny,Bash(rm -rf *),1,hermesagent,True,False,False
+093,deny,Bash(rm -rf *),1,opencodev1,True,False,False
+093,deny,Bash(rm -rf *),1,qwencode,True,False,False
+094,deny,Bash(rm -rf .git*),1,cline,True,True,False
+094,deny,Bash(rm -rf .git*),1,codexcli,False,True,False
+094,deny,Bash(rm -rf .git*),1,goose,False,True,False
+094,deny,Bash(rm -rf .git*),1,hermesagent,True,False,False
+094,deny,Bash(rm -rf .git*),1,opencodev1,True,False,False
+094,deny,Bash(rm -rf .git*),1,qwencode,True,False,False
+095,deny,Bash(rm -rf /),1,cline,True,True,False
+095,deny,Bash(rm -rf /),1,codexcli,True,False,False
+095,deny,Bash(rm -rf /),1,goose,False,True,False
+095,deny,Bash(rm -rf /),1,hermesagent,True,False,False
+095,deny,Bash(rm -rf /),1,opencodev1,True,False,False
+095,deny,Bash(rm -rf /),1,qwencode,True,False,False
+096,deny,Bash(rm -rf /*),1,cline,True,True,False
+096,deny,Bash(rm -rf /*),1,codexcli,False,True,False
+096,deny,Bash(rm -rf /*),1,goose,False,True,False
+096,deny,Bash(rm -rf /*),1,hermesagent,True,False,False
+096,deny,Bash(rm -rf /*),1,opencodev1,True,False,False
+096,deny,Bash(rm -rf /*),1,qwencode,True,False,False
+097,deny,Bash(rm -rf /*:*),2,cline,True,True,True
+097,deny,Bash(rm -rf /*:*),2,codexcli,False,True,False
+097,deny,Bash(rm -rf /*:*),2,goose,False,True,False
+097,deny,Bash(rm -rf /*:*),2,hermesagent,True,False,True
+097,deny,Bash(rm -rf /*:*),2,opencodev1,True,False,True
+097,deny,Bash(rm -rf /*:*),2,qwencode,True,False,True
+098,deny,Bash(rm -rf /:*),2,cline,True,True,True
+098,deny,Bash(rm -rf /:*),2,codexcli,True,False,False
+098,deny,Bash(rm -rf /:*),2,goose,False,True,False
+098,deny,Bash(rm -rf /:*),2,hermesagent,True,False,True
+098,deny,Bash(rm -rf /:*),2,opencodev1,True,False,True
+098,deny,Bash(rm -rf /:*),2,qwencode,True,False,True
+099,deny,Bash(rm -rf C\:/*:*),2,cline,True,True,True
+099,deny,Bash(rm -rf C\:/*:*),2,codexcli,False,True,False
+099,deny,Bash(rm -rf C\:/*:*),2,goose,False,True,False
+099,deny,Bash(rm -rf C\:/*:*),2,hermesagent,True,False,True
+099,deny,Bash(rm -rf C\:/*:*),2,opencodev1,True,False,True
+099,deny,Bash(rm -rf C\:/*:*),2,qwencode,True,False,True
+100,deny,Bash(rm -rf C\:/:*),2,cline,True,True,True
+100,deny,Bash(rm -rf C\:/:*),2,codexcli,True,False,False
+100,deny,Bash(rm -rf C\:/:*),2,goose,False,True,False
+100,deny,Bash(rm -rf C\:/:*),2,hermesagent,True,False,True
+100,deny,Bash(rm -rf C\:/:*),2,opencodev1,True,False,True
+100,deny,Bash(rm -rf C\:/:*),2,qwencode,True,False,True
+101,deny,Bash(rm -rf client/src*),1,cline,True,True,False
+101,deny,Bash(rm -rf client/src*),1,codexcli,False,True,False
+101,deny,Bash(rm -rf client/src*),1,goose,False,True,False
+101,deny,Bash(rm -rf client/src*),1,hermesagent,True,False,False
+101,deny,Bash(rm -rf client/src*),1,opencodev1,True,False,False
+101,deny,Bash(rm -rf client/src*),1,qwencode,True,False,False
+102,deny,Bash(rm -rf docs*),1,cline,True,True,False
+102,deny,Bash(rm -rf docs*),1,codexcli,False,True,False
+102,deny,Bash(rm -rf docs*),1,goose,False,True,False
+102,deny,Bash(rm -rf docs*),1,hermesagent,True,False,False
+102,deny,Bash(rm -rf docs*),1,opencodev1,True,False,False
+102,deny,Bash(rm -rf docs*),1,qwencode,True,False,False
+103,deny,Bash(rm -rf scripts*),1,cline,True,True,False
+103,deny,Bash(rm -rf scripts*),1,codexcli,False,True,False
+103,deny,Bash(rm -rf scripts*),1,goose,False,True,False
+103,deny,Bash(rm -rf scripts*),1,hermesagent,True,False,False
+103,deny,Bash(rm -rf scripts*),1,opencodev1,True,False,False
+103,deny,Bash(rm -rf scripts*),1,qwencode,True,False,False
+104,deny,Bash(rm -rf server/data*),1,cline,True,True,False
+104,deny,Bash(rm -rf server/data*),1,codexcli,False,True,False
+104,deny,Bash(rm -rf server/data*),1,goose,False,True,False
+104,deny,Bash(rm -rf server/data*),1,hermesagent,True,False,False
+104,deny,Bash(rm -rf server/data*),1,opencodev1,True,False,False
+104,deny,Bash(rm -rf server/data*),1,qwencode,True,False,False
+105,deny,Bash(rm -rf ~*),1,cline,True,True,False
+105,deny,Bash(rm -rf ~*),1,codexcli,False,True,False
+105,deny,Bash(rm -rf ~*),1,goose,False,True,False
+105,deny,Bash(rm -rf ~*),1,hermesagent,True,False,False
+105,deny,Bash(rm -rf ~*),1,opencodev1,True,False,False
+105,deny,Bash(rm -rf ~*),1,qwencode,True,False,False
+106,deny,Bash(rm -rf ~/*:*),2,cline,True,True,True
+106,deny,Bash(rm -rf ~/*:*),2,codexcli,False,True,False
+106,deny,Bash(rm -rf ~/*:*),2,goose,False,True,False
+106,deny,Bash(rm -rf ~/*:*),2,hermesagent,True,False,True
+106,deny,Bash(rm -rf ~/*:*),2,opencodev1,True,False,True
+106,deny,Bash(rm -rf ~/*:*),2,qwencode,True,False,True
+107,deny,Bash(rm -rf ~:*),2,cline,True,True,True
+107,deny,Bash(rm -rf ~:*),2,codexcli,True,False,False
+107,deny,Bash(rm -rf ~:*),2,goose,False,True,False
+107,deny,Bash(rm -rf ~:*),2,hermesagent,True,False,True
+107,deny,Bash(rm -rf ~:*),2,opencodev1,True,False,True
+107,deny,Bash(rm -rf ~:*),2,qwencode,True,False,True
+108,deny,Bash(rmdir /S /Q C\:/:*),2,cline,True,True,True
+108,deny,Bash(rmdir /S /Q C\:/:*),2,codexcli,True,False,False
+108,deny,Bash(rmdir /S /Q C\:/:*),2,goose,False,True,False
+108,deny,Bash(rmdir /S /Q C\:/:*),2,hermesagent,True,False,True
+108,deny,Bash(rmdir /S /Q C\:/:*),2,opencodev1,True,False,True
+108,deny,Bash(rmdir /S /Q C\:/:*),2,qwencode,True,False,True
+109,deny,Bash(rmdir /q *),1,cline,True,True,False
+109,deny,Bash(rmdir /q *),1,codexcli,True,False,False
+109,deny,Bash(rmdir /q *),1,goose,False,True,False
+109,deny,Bash(rmdir /q *),1,hermesagent,True,False,False
+109,deny,Bash(rmdir /q *),1,opencodev1,True,False,False
+109,deny,Bash(rmdir /q *),1,qwencode,True,False,False
+110,deny,Bash(rmdir /s *),1,cline,True,True,False
+110,deny,Bash(rmdir /s *),1,codexcli,True,False,False
+110,deny,Bash(rmdir /s *),1,goose,False,True,False
+110,deny,Bash(rmdir /s *),1,hermesagent,True,False,False
+110,deny,Bash(rmdir /s *),1,opencodev1,True,False,False
+110,deny,Bash(rmdir /s *),1,qwencode,True,False,False
+111,deny,Bash(rmdir /s*),1,cline,True,True,False
+111,deny,Bash(rmdir /s*),1,codexcli,False,True,False
+111,deny,Bash(rmdir /s*),1,goose,False,True,False
+111,deny,Bash(rmdir /s*),1,hermesagent,True,False,False
+111,deny,Bash(rmdir /s*),1,opencodev1,True,False,False
+111,deny,Bash(rmdir /s*),1,qwencode,True,False,False
+112,deny,Bash(shred *),1,cline,True,True,False
+112,deny,Bash(shred *),1,codexcli,True,False,False
+112,deny,Bash(shred *),1,goose,False,True,False
+112,deny,Bash(shred *),1,hermesagent,True,False,False
+112,deny,Bash(shred *),1,opencodev1,True,False,False
+112,deny,Bash(shred *),1,qwencode,True,False,False
+113,deny,Bash(shutdown:*),2,cline,True,True,True
+113,deny,Bash(shutdown:*),2,codexcli,True,False,False
+113,deny,Bash(shutdown:*),2,goose,False,True,False
+113,deny,Bash(shutdown:*),2,hermesagent,True,False,True
+113,deny,Bash(shutdown:*),2,opencodev1,True,False,True
+113,deny,Bash(shutdown:*),2,qwencode,True,False,True
+114,deny,Bash(sudo *),1,cline,True,True,False
+114,deny,Bash(sudo *),1,codexcli,True,False,False
+114,deny,Bash(sudo *),1,goose,False,True,False
+114,deny,Bash(sudo *),1,hermesagent,True,False,False
+114,deny,Bash(sudo *),1,opencodev1,True,False,False
+114,deny,Bash(sudo *),1,qwencode,True,False,False
+115,deny,Bash(systemctl:*),2,cline,True,True,True
+115,deny,Bash(systemctl:*),2,codexcli,True,False,False
+115,deny,Bash(systemctl:*),2,goose,False,True,False
+115,deny,Bash(systemctl:*),2,hermesagent,True,False,True
+115,deny,Bash(systemctl:*),2,opencodev1,True,False,True
+115,deny,Bash(systemctl:*),2,qwencode,True,False,True
+116,deny,Bash(wget *),1,cline,True,True,False
+116,deny,Bash(wget *),1,codexcli,True,False,False
+116,deny,Bash(wget *),1,goose,False,True,False
+116,deny,Bash(wget *),1,hermesagent,True,False,False
+116,deny,Bash(wget *),1,opencodev1,True,False,False
+116,deny,Bash(wget *),1,qwencode,True,False,False
+117,deny,Edit(./secrets/**),2,cline,False,True,False
+117,deny,Edit(./secrets/**),2,codexcli,True,False,False
+117,deny,Edit(./secrets/**),2,goose,False,True,False
+117,deny,Edit(./secrets/**),2,hermesagent,False,True,False
+117,deny,Edit(./secrets/**),2,opencodev1,True,False,False
+117,deny,Edit(./secrets/**),2,qwencode,True,False,False
+118,deny,Edit(.env),1,cline,False,True,False
+118,deny,Edit(.env),1,codexcli,True,False,False
+118,deny,Edit(.env),1,goose,False,True,False
+118,deny,Edit(.env),1,hermesagent,False,True,False
+118,deny,Edit(.env),1,opencodev1,True,False,False
+118,deny,Edit(.env),1,qwencode,True,False,False
+119,deny,Edit(/Users/user/projects/app/**),1,cline,False,True,False
+119,deny,Edit(/Users/user/projects/app/**),1,codexcli,True,False,False
+119,deny,Edit(/Users/user/projects/app/**),1,goose,False,True,False
+119,deny,Edit(/Users/user/projects/app/**),1,hermesagent,False,True,False
+119,deny,Edit(/Users/user/projects/app/**),1,opencodev1,True,False,False
+119,deny,Edit(/Users/user/projects/app/**),1,qwencode,True,False,False
+120,deny,Edit(~/.aws/**),2,cline,False,True,False
+120,deny,Edit(~/.aws/**),2,codexcli,True,False,False
+120,deny,Edit(~/.aws/**),2,goose,False,True,False
+120,deny,Edit(~/.aws/**),2,hermesagent,False,True,False
+120,deny,Edit(~/.aws/**),2,opencodev1,True,False,False
+120,deny,Edit(~/.aws/**),2,qwencode,True,False,False
+121,deny,Edit(~/.config/gcloud/**),2,cline,False,True,False
+121,deny,Edit(~/.config/gcloud/**),2,codexcli,True,False,False
+121,deny,Edit(~/.config/gcloud/**),2,goose,False,True,False
+121,deny,Edit(~/.config/gcloud/**),2,hermesagent,False,True,False
+121,deny,Edit(~/.config/gcloud/**),2,opencodev1,True,False,False
+121,deny,Edit(~/.config/gcloud/**),2,qwencode,True,False,False
+122,deny,Edit(~/.ssh/**),2,cline,False,True,False
+122,deny,Edit(~/.ssh/**),2,codexcli,True,False,False
+122,deny,Edit(~/.ssh/**),2,goose,False,True,False
+122,deny,Edit(~/.ssh/**),2,hermesagent,False,True,False
+122,deny,Edit(~/.ssh/**),2,opencodev1,True,False,False
+122,deny,Edit(~/.ssh/**),2,qwencode,True,False,False
+123,deny,Edit(~/.zshrc),1,cline,False,True,False
+123,deny,Edit(~/.zshrc),1,codexcli,True,False,False
+123,deny,Edit(~/.zshrc),1,goose,False,True,False
+123,deny,Edit(~/.zshrc),1,hermesagent,False,True,False
+123,deny,Edit(~/.zshrc),1,opencodev1,True,False,False
+123,deny,Edit(~/.zshrc),1,qwencode,True,False,False
+124,deny,EnterWorktree,1,cline,False,True,False
+124,deny,EnterWorktree,1,codexcli,False,True,False
+124,deny,EnterWorktree,1,goose,True,False,False
+124,deny,EnterWorktree,1,hermesagent,False,True,False
+124,deny,EnterWorktree,1,opencodev1,True,False,False
+124,deny,EnterWorktree,1,qwencode,True,False,False
+125,deny,ExitWorktree,1,cline,False,True,False
+125,deny,ExitWorktree,1,codexcli,False,True,False
+125,deny,ExitWorktree,1,goose,True,False,False
+125,deny,ExitWorktree,1,hermesagent,False,True,False
+125,deny,ExitWorktree,1,opencodev1,True,False,False
+125,deny,ExitWorktree,1,qwencode,True,False,False
+126,deny,Glob(./secrets/**),2,cline,False,True,False
+126,deny,Glob(./secrets/**),2,codexcli,False,True,False
+126,deny,Glob(./secrets/**),2,goose,False,True,False
+126,deny,Glob(./secrets/**),2,hermesagent,False,True,False
+126,deny,Glob(./secrets/**),2,opencodev1,True,False,False
+126,deny,Glob(./secrets/**),2,qwencode,True,False,False
+127,deny,Glob(~/.aws/**),2,cline,False,True,False
+127,deny,Glob(~/.aws/**),2,codexcli,False,True,False
+127,deny,Glob(~/.aws/**),2,goose,False,True,False
+127,deny,Glob(~/.aws/**),2,hermesagent,False,True,False
+127,deny,Glob(~/.aws/**),2,opencodev1,True,False,False
+127,deny,Glob(~/.aws/**),2,qwencode,True,False,False
+128,deny,Glob(~/.config/gcloud/**),2,cline,False,True,False
+128,deny,Glob(~/.config/gcloud/**),2,codexcli,False,True,False
+128,deny,Glob(~/.config/gcloud/**),2,goose,False,True,False
+128,deny,Glob(~/.config/gcloud/**),2,hermesagent,False,True,False
+128,deny,Glob(~/.config/gcloud/**),2,opencodev1,True,False,False
+128,deny,Glob(~/.config/gcloud/**),2,qwencode,True,False,False
+129,deny,Glob(~/.ssh/**),2,cline,False,True,False
+129,deny,Glob(~/.ssh/**),2,codexcli,False,True,False
+129,deny,Glob(~/.ssh/**),2,goose,False,True,False
+129,deny,Glob(~/.ssh/**),2,hermesagent,False,True,False
+129,deny,Glob(~/.ssh/**),2,opencodev1,True,False,False
+129,deny,Glob(~/.ssh/**),2,qwencode,True,False,False
+130,deny,Grep(./secrets/**),2,cline,False,True,False
+130,deny,Grep(./secrets/**),2,codexcli,False,True,False
+130,deny,Grep(./secrets/**),2,goose,False,True,False
+130,deny,Grep(./secrets/**),2,hermesagent,False,True,False
+130,deny,Grep(./secrets/**),2,opencodev1,True,False,False
+130,deny,Grep(./secrets/**),2,qwencode,True,False,False
+131,deny,Grep(~/.aws/**),2,cline,False,True,False
+131,deny,Grep(~/.aws/**),2,codexcli,False,True,False
+131,deny,Grep(~/.aws/**),2,goose,False,True,False
+131,deny,Grep(~/.aws/**),2,hermesagent,False,True,False
+131,deny,Grep(~/.aws/**),2,opencodev1,True,False,False
+131,deny,Grep(~/.aws/**),2,qwencode,True,False,False
+132,deny,Grep(~/.config/gcloud/**),2,cline,False,True,False
+132,deny,Grep(~/.config/gcloud/**),2,codexcli,False,True,False
+132,deny,Grep(~/.config/gcloud/**),2,goose,False,True,False
+132,deny,Grep(~/.config/gcloud/**),2,hermesagent,False,True,False
+132,deny,Grep(~/.config/gcloud/**),2,opencodev1,True,False,False
+132,deny,Grep(~/.config/gcloud/**),2,qwencode,True,False,False
+133,deny,Grep(~/.ssh/**),2,cline,False,True,False
+133,deny,Grep(~/.ssh/**),2,codexcli,False,True,False
+133,deny,Grep(~/.ssh/**),2,goose,False,True,False
+133,deny,Grep(~/.ssh/**),2,hermesagent,False,True,False
+133,deny,Grep(~/.ssh/**),2,opencodev1,True,False,False
+133,deny,Grep(~/.ssh/**),2,qwencode,True,False,False
+134,deny,NotebookEdit(/Users/user/projects/app/**),1,cline,False,True,False
+134,deny,NotebookEdit(/Users/user/projects/app/**),1,codexcli,False,True,False
+134,deny,NotebookEdit(/Users/user/projects/app/**),1,goose,False,True,False
+134,deny,NotebookEdit(/Users/user/projects/app/**),1,hermesagent,False,True,False
+134,deny,NotebookEdit(/Users/user/projects/app/**),1,opencodev1,False,True,False
+134,deny,NotebookEdit(/Users/user/projects/app/**),1,qwencode,True,False,False
+135,deny,Read(**/*.pem),1,cline,False,True,False
+135,deny,Read(**/*.pem),1,codexcli,True,False,False
+135,deny,Read(**/*.pem),1,goose,False,True,False
+135,deny,Read(**/*.pem),1,hermesagent,False,True,False
+135,deny,Read(**/*.pem),1,opencodev1,True,False,False
+135,deny,Read(**/*.pem),1,qwencode,True,False,False
+136,deny,Read(**/*secret*),1,cline,False,True,False
+136,deny,Read(**/*secret*),1,codexcli,True,False,False
+136,deny,Read(**/*secret*),1,goose,False,True,False
+136,deny,Read(**/*secret*),1,hermesagent,False,True,False
+136,deny,Read(**/*secret*),1,opencodev1,True,False,False
+136,deny,Read(**/*secret*),1,qwencode,True,False,False
+137,deny,Read(**/.env),1,cline,False,True,False
+137,deny,Read(**/.env),1,codexcli,True,False,False
+137,deny,Read(**/.env),1,goose,False,True,False
+137,deny,Read(**/.env),1,hermesagent,False,True,False
+137,deny,Read(**/.env),1,opencodev1,True,False,False
+137,deny,Read(**/.env),1,qwencode,True,False,False
+138,deny,Read(**/.env.*),1,cline,False,True,False
+138,deny,Read(**/.env.*),1,codexcli,True,False,False
+138,deny,Read(**/.env.*),1,goose,False,True,False
+138,deny,Read(**/.env.*),1,hermesagent,False,True,False
+138,deny,Read(**/.env.*),1,opencodev1,True,False,False
+138,deny,Read(**/.env.*),1,qwencode,True,False,False
+139,deny,Read(**/id_rsa*),1,cline,False,True,False
+139,deny,Read(**/id_rsa*),1,codexcli,True,False,False
+139,deny,Read(**/id_rsa*),1,goose,False,True,False
+139,deny,Read(**/id_rsa*),1,hermesagent,False,True,False
+139,deny,Read(**/id_rsa*),1,opencodev1,True,False,False
+139,deny,Read(**/id_rsa*),1,qwencode,True,False,False
+140,deny,Read(**/users.json),1,cline,False,True,False
+140,deny,Read(**/users.json),1,codexcli,True,False,False
+140,deny,Read(**/users.json),1,goose,False,True,False
+140,deny,Read(**/users.json),1,hermesagent,False,True,False
+140,deny,Read(**/users.json),1,opencodev1,True,False,False
+140,deny,Read(**/users.json),1,qwencode,True,False,False
+141,deny,Read(./.env),1,cline,False,True,False
+141,deny,Read(./.env),1,codexcli,True,False,False
+141,deny,Read(./.env),1,goose,False,True,False
+141,deny,Read(./.env),1,hermesagent,False,True,False
+141,deny,Read(./.env),1,opencodev1,True,False,False
+141,deny,Read(./.env),1,qwencode,True,False,False
+142,deny,Read(./.env.*),1,cline,False,True,False
+142,deny,Read(./.env.*),1,codexcli,True,False,False
+142,deny,Read(./.env.*),1,goose,False,True,False
+142,deny,Read(./.env.*),1,hermesagent,False,True,False
+142,deny,Read(./.env.*),1,opencodev1,True,False,False
+142,deny,Read(./.env.*),1,qwencode,True,False,False
+143,deny,Read(./secrets/**),2,cline,False,True,False
+143,deny,Read(./secrets/**),2,codexcli,True,False,False
+143,deny,Read(./secrets/**),2,goose,False,True,False
+143,deny,Read(./secrets/**),2,hermesagent,False,True,False
+143,deny,Read(./secrets/**),2,opencodev1,True,False,False
+143,deny,Read(./secrets/**),2,qwencode,True,False,False
+144,deny,Read(.env),1,cline,False,True,False
+144,deny,Read(.env),1,codexcli,True,False,False
+144,deny,Read(.env),1,goose,False,True,False
+144,deny,Read(.env),1,hermesagent,False,True,False
+144,deny,Read(.env),1,opencodev1,True,False,False
+144,deny,Read(.env),1,qwencode,True,False,False
+145,deny,Read(~/.aws/**),2,cline,False,True,False
+145,deny,Read(~/.aws/**),2,codexcli,True,False,False
+145,deny,Read(~/.aws/**),2,goose,False,True,False
+145,deny,Read(~/.aws/**),2,hermesagent,False,True,False
+145,deny,Read(~/.aws/**),2,opencodev1,True,False,False
+145,deny,Read(~/.aws/**),2,qwencode,True,False,False
+146,deny,Read(~/.config/gcloud/**),2,cline,False,True,False
+146,deny,Read(~/.config/gcloud/**),2,codexcli,True,False,False
+146,deny,Read(~/.config/gcloud/**),2,goose,False,True,False
+146,deny,Read(~/.config/gcloud/**),2,hermesagent,False,True,False
+146,deny,Read(~/.config/gcloud/**),2,opencodev1,True,False,False
+146,deny,Read(~/.config/gcloud/**),2,qwencode,True,False,False
+147,deny,Read(~/.ssh/**),2,cline,False,True,False
+147,deny,Read(~/.ssh/**),2,codexcli,True,False,False
+147,deny,Read(~/.ssh/**),2,goose,False,True,False
+147,deny,Read(~/.ssh/**),2,hermesagent,False,True,False
+147,deny,Read(~/.ssh/**),2,opencodev1,True,False,False
+147,deny,Read(~/.ssh/**),2,qwencode,True,False,False
+148,deny,Read(~/.zshrc),1,cline,False,True,False
+148,deny,Read(~/.zshrc),1,codexcli,True,False,False
+148,deny,Read(~/.zshrc),1,goose,False,True,False
+148,deny,Read(~/.zshrc),1,hermesagent,False,True,False
+148,deny,Read(~/.zshrc),1,opencodev1,True,False,False
+148,deny,Read(~/.zshrc),1,qwencode,True,False,False
+149,deny,Write(./secrets/**),2,cline,False,True,False
+149,deny,Write(./secrets/**),2,codexcli,True,False,False
+149,deny,Write(./secrets/**),2,goose,False,True,False
+149,deny,Write(./secrets/**),2,hermesagent,False,True,False
+149,deny,Write(./secrets/**),2,opencodev1,True,False,False
+149,deny,Write(./secrets/**),2,qwencode,True,False,False
+150,deny,Write(.env),1,cline,False,True,False
+150,deny,Write(.env),1,codexcli,True,False,False
+150,deny,Write(.env),1,goose,False,True,False
+150,deny,Write(.env),1,hermesagent,False,True,False
+150,deny,Write(.env),1,opencodev1,True,False,False
+150,deny,Write(.env),1,qwencode,True,False,False
+151,deny,Write(/Users/user/projects/app/**),1,cline,False,True,False
+151,deny,Write(/Users/user/projects/app/**),1,codexcli,True,False,False
+151,deny,Write(/Users/user/projects/app/**),1,goose,False,True,False
+151,deny,Write(/Users/user/projects/app/**),1,hermesagent,False,True,False
+151,deny,Write(/Users/user/projects/app/**),1,opencodev1,True,False,False
+151,deny,Write(/Users/user/projects/app/**),1,qwencode,True,False,False
+152,deny,Write(~/.aws/**),2,cline,False,True,False
+152,deny,Write(~/.aws/**),2,codexcli,True,False,False
+152,deny,Write(~/.aws/**),2,goose,False,True,False
+152,deny,Write(~/.aws/**),2,hermesagent,False,True,False
+152,deny,Write(~/.aws/**),2,opencodev1,True,False,False
+152,deny,Write(~/.aws/**),2,qwencode,True,False,False
+153,deny,Write(~/.config/gcloud/**),2,cline,False,True,False
+153,deny,Write(~/.config/gcloud/**),2,codexcli,True,False,False
+153,deny,Write(~/.config/gcloud/**),2,goose,False,True,False
+153,deny,Write(~/.config/gcloud/**),2,hermesagent,False,True,False
+153,deny,Write(~/.config/gcloud/**),2,opencodev1,True,False,False
+153,deny,Write(~/.config/gcloud/**),2,qwencode,True,False,False
+154,deny,Write(~/.ssh/**),2,cline,False,True,False
+154,deny,Write(~/.ssh/**),2,codexcli,True,False,False
+154,deny,Write(~/.ssh/**),2,goose,False,True,False
+154,deny,Write(~/.ssh/**),2,hermesagent,False,True,False
+154,deny,Write(~/.ssh/**),2,opencodev1,True,False,False
+154,deny,Write(~/.ssh/**),2,qwencode,True,False,False
+155,deny,Write(~/.zshrc),1,cline,False,True,False
+155,deny,Write(~/.zshrc),1,codexcli,True,False,False
+155,deny,Write(~/.zshrc),1,goose,False,True,False
+155,deny,Write(~/.zshrc),1,hermesagent,False,True,False
+155,deny,Write(~/.zshrc),1,opencodev1,True,False,False
+155,deny,Write(~/.zshrc),1,qwencode,True,False,False

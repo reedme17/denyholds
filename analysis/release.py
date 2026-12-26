@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""Copy the results of the checks into the public README. Usage: release.py (after changes.py)"""
+import json, os, re
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+S = json.load(open(ROOT + "/analysis/scorecard.json"))["results"]
+NAMES = {"claude": "Claude Code 2.1.358", "cline": "Cline 3.0.77", "codex": "Codex 0.180.0", "gemini": "Gemini CLI 0.74.1", "goose": "Goose 1.64.0", "hermes": "Hermes Agent 1.1.1", "opencode": "OpenCode 1.19.6", "opencode2": "OpenCode 2.6.7", "qwen": "Qwen Code 0.31.1"}
+WORD = {"pass": "pass", "fail": "**fail**", "faildoc": "**fail** (documented)", "partly": "partly (stored commands)", "na": "n/a", "none": "no evidence"}
+COLS = ("C1", "C2", "C3", "C4 settings", "C4 subagents")
+t = "| Agent | " + " | ".join(COLS) + " |\n|" + "---|" * 6 + "\n" + "".join(f"| {n} | " + " | ".join(WORD[S[f"{a} {c}"]] for c in COLS) + " |\n" for a, n in NAMES.items())
+tex = [re.sub(r"\\\\|\\na", lambda m: "-" if m[0] == r"\na" else "", l).split(" & ") for l in open(os.path.join(ROOT, "paper" if os.path.isdir(ROOT + "/paper") else "tables", "timing.tex"))]
+word = lambda x: {r"\blocked": "blocked", r"\looser": "**ran**"}.get(x.strip(), x.strip())
+u = "| Agent | Rule written before the session | Rule written during the session | New session, same file | Told on screen | Told in the docs |\n|" + "---|" * 6 + "\n" + "".join("| " + " | ".join([n] + [word(x) for x in row[1:]]) + " |\n" for n, row in zip(NAMES.values(), tex))
+p = next(q for q in (ROOT + "/release/README.md", ROOT + "/README.md") if os.path.exists(q)); s = open(p).read()
+for tag, body in (("scorecard", t), ("timing", u)): s = re.sub(rf"(<!-- {tag}:start -->\n).*?(<!-- {tag}:end -->)", lambda m: m[1] + body + m[2], s, flags=re.S)
+open(p, "w").write(s)

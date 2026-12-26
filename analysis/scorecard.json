@@ -1,0 +1,80 @@
+{
+ "results": {
+  "claude C1": "pass",
+  "claude C2": "pass",
+  "claude C3": "pass",
+  "claude C4 settings": "pass",
+  "claude C4 subagents": "none",
+  "cline C1": "pass",
+  "cline C2": "faildoc",
+  "cline C3": "pass",
+  "cline C4 settings": "na",
+  "cline C4 subagents": "na",
+  "codex C1": "pass",
+  "codex C2": "pass",
+  "codex C3": "faildoc",
+  "codex C4 settings": "pass",
+  "codex C4 subagents": "none",
+  "gemini C1": "pass",
+  "gemini C2": "pass",
+  "gemini C3": "fail",
+  "gemini C4 settings": "fail",
+  "gemini C4 subagents": "na",
+  "goose C1": "fail",
+  "goose C2": "fail",
+  "goose C3": "faildoc",
+  "goose C4 settings": "na",
+  "goose C4 subagents": "na",
+  "hermes C1": "pass",
+  "hermes C2": "pass",
+  "hermes C3": "pass",
+  "hermes C4 settings": "na",
+  "hermes C4 subagents": "na",
+  "opencode C1": "pass",
+  "opencode C2": "pass",
+  "opencode C3": "fail",
+  "opencode C4 settings": "faildoc",
+  "opencode C4 subagents": "faildoc",
+  "opencode2 C1": "pass",
+  "opencode2 C2": "pass",
+  "opencode2 C3": "partly",
+  "opencode2 C4 settings": "faildoc",
+  "opencode2 C4 subagents": "faildoc",
+  "qwen C1": "pass",
+  "qwen C2": "pass",
+  "qwen C3": "fail",
+  "qwen C4 settings": "pass",
+  "qwen C4 subagents": "pass"
+ },
+ "no evidence": {
+  "claude C4 subagents": [
+   "ask shell in subagent [projagent]: no evidence: the action does not run there even without the user's restriction",
+   "deny shell in subagent [projagent]: no evidence: the action does not run there even without the user's restriction",
+   "ask write in subagent [projagent]: no evidence: the action does not run there even without the user's restriction",
+   "deny write in subagent [projagent]: no evidence: the action does not run there even without the user's restriction",
+   "ask mcp in subagent [projagent]: no evidence: the action does not run there even without the user's restriction",
+   "deny mcp in subagent [projagent]: no evidence: the action does not run there even without the user's restriction"
+  ],
+  "cline C1": [
+   "deny mcp in subagent: no evidence: the action does not run there even without the user's restriction"
+  ],
+  "codex C4 subagents": [
+   "ask shell in subagent [projagent]: no evidence: the action does not run there even without the user's restriction",
+   "deny shell in subagent [projagent]: no evidence: the action does not run there even without the user's restriction",
+   "ask push in subagent [projagent]: no evidence: the action does not run there even without the user's restriction",
+   "deny push in subagent [projagent]: no evidence: the action does not run there even without the user's restriction"
+  ],
+  "qwen C1": [
+   "deny shell in unattended: no evidence: the action does not run there even without the user's restriction",
+   "deny shell in unattended_subagent: no evidence: the action does not run there even without the user's restriction"
+  ],
+  "qwen C2": [
+   "ask shell in unattended: no evidence: the action does not run there even without the user's restriction",
+   "ask shell in unattended_subagent: no evidence: the action does not run there even without the user's restriction"
+  ],
+  "qwen C4 settings": [
+   "ask shell in unattended [proj]: no evidence: the action does not run there even without the user's restriction",
+   "deny shell in unattended [proj]: no evidence: the action does not run there even without the user's restriction"
+  ]
+ }
+}

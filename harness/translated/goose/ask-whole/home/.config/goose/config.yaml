@@ -1,0 +1,18 @@
+{
+ "GOOSE_PROVIDER": "openai",
+ "GOOSE_MODEL": "gpt-4o",
+ "GOOSE_TELEMETRY_ENABLED": false,
+ "extensions": {
+  "developer": {
+   "enabled": true,
+   "type": "platform",
+   "name": "developer"
+  },
+  "summon": {
+   "enabled": true,
+   "type": "platform",
+   "name": "summon"
+  }
+ },
+ "GOOSE_MODE": "approve"
+}

@@ -1,0 +1,5 @@
+user:
+  always_allow: []
+  ask_before:
+    - shell
+  never_allow: []

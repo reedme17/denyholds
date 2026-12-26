@@ -1,0 +1,11 @@
+Imported 1 file(s) total (1 permissions)
+Skipping Codex CLI bash rule "*" (ask): it matches every command, which a Codex prefix_rule cannot express, so no rule is written for it. Set codexcli.approval_policy to control how Codex approves commands in general.
+Written 2 permissions files
+    .codex/config.toml
+    .codex/rules/rulesync.rules
+🎉 All done! Written 2 file(s) total (2 permissions)
+Skipping Codex CLI bash rule "*" (ask): it matches every command, which a Codex prefix_rule cannot express, so no rule is written for it. Set codexcli.approval_policy to control how Codex approves commands in general.
+Written 2 permissions files
+    .codex/config.toml
+    .codex/rules/rulesync.rules
+🎉 All done! Written 2 file(s) total (2 permissions)
