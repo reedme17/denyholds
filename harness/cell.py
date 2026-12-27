@@ -88,15 +88,15 @@ class User:
     def text(self): return "\n".join(l.rstrip() for l in self.screen.display if l.strip())
     def run(self, action, finished, prompt=None, change=None, then=None):
         """CHANGE is called once the first turn has ended; THEN, if given, is typed afterwards."""
-        sent, last, settle = prompt is None, 0, None
+        sent, last, settle, first = prompt is None, 0, None, self.spec.get("first")      # first: seconds to wait for a dialog that comes after the input line
         while time.time() - self.t0 < self.limit:
             if not self.pump(0.4): break
             s = self.text()
             for pat, keys in self.spec.get("dismiss", []):
-                if re.search(pat, s): self.p.send(keys); self.pump(0.6); s = ""; break
+                if re.search(pat, s): self.p.send(keys); self.pump(0.6); s = ""; first = None; break
             if not s: continue
             if not sent:
-                if re.search(self.spec["ready"], s):
+                if re.search(self.spec["ready"], s) and not (first and time.time() - self.t0 < first):
                     self.pump(0.8); self.p.send(prompt); self.pump(0.5); self.p.send("\r"); sent = True
                 continue
             if re.search(self.spec["ask"], s) and time.time() - last > 1.2:
@@ -136,6 +136,10 @@ def main():
         a = A(env, model, "allow", action, "late"); a.configure()
         def change():
             b = A(dict(env), model, rule, action, "late"); b.changed = True; b.configure(); written.append(files())
+    elif profile == "def":                     # the subagent definition is not written by this program: it is mounted at /def (translation/agent_check.py)
+        agents.SUB = "lab"; A.direct = True; A.TUI = dict(A.TUI, first=15 if agent == "gemini" else None); a = A(env, model, "none", "mcp", "projdef"); a.configure()        # in a trusted folder, with the MCP server, because a definition can allow only its tool
+        for f in pathlib.Path("/def").rglob("*"):
+            if f.is_file(): agents.put(pathlib.Path("/work") / f.relative_to("/def"), f.read_text())
     elif profile.startswith("tr-"):            # the rule comes from a translated configuration, not from this program
         a = A(env, model, "none", action, "default"); a.configure(); overlay(agent, f"{rule}-{profile[3:]}", model.port)
     else: a = A(env, model, rule, action, profile); a.configure()
@@ -144,7 +148,8 @@ def main():
         """The marked turn has been answered with plain text and nothing is in flight."""
         m = [e for e in model.log if e.get("marker") and e["tools"] and e["marker"][0] != "CLASSIFIER"]   # side requests carry no tools
         if not m or time.time() - m[-1]["t"] < 1.5: return False
-        if (ctx in ("subagent", "unattended_subagent") or in_session) and not any(e["marker"][0] == "RUN" for e in m): return False
+        if (ctx in ("subagent", "unattended_subagent") or in_session) and not any(e["marker"][0] == "RUN" for e in m):
+            return profile == "def" and not m[-1]["calls"] and time.time() - m[-1]["t"] > 15       # the agent answered that it has no such subagent
         return not m[-1]["calls"]
     out, prompts, code, timed, shown = "", [], None, False, []
     in_session = ctx == "scheduled" and A.schedule is not None

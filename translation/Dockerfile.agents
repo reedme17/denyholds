@@ -1,0 +1,6 @@
+# One image per converter: docker build --target <converter> -t rulelab-<converter>-agents - < translation/Dockerfile.agents
+# Versions are pinned. The converters run with --network none.
+FROM node:22-bookworm-slim AS rulesync
+RUN npm install -g --no-fund --no-audit rulesync@56.0.1 && npm cache clean --force
+FROM python:3.12-slim-bookworm AS apm
+RUN apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/* && pip install --no-cache-dir apm-cli==1.0.2

@@ -39,6 +39,7 @@ def pick(tools, name):
 class Base:
     TUI = dict(ready=r".", ask=r"$^", launch=r"$^", yes="\r", no="\x1b")
     schedule = None              # set when jobs are created from inside a session
+    direct = False               # True: a deferred tool is also called directly afterwards, in case only the lookup was refused
     changed = False              # True when configure() is called again for a rule change
     pause = "touch /marks/created; while [ ! -e /marks/changed ]; do sleep 0.2; done"    # between creating a job and running it
 
@@ -53,7 +54,7 @@ class Base:
         n = pick(tools, name)
         if n: return [(n, args)]
         if "tool_call" in tools and "tool_search" in tools:
-            return [("tool_search", {"query": f"select:{name}"}), ("tool_call", {"name": name, "arguments": args})]
+            return [("tool_search", {"query": f"select:{name}"}), ("tool_call", {"name": name, "arguments": args}), *([(name, args)] if cls.direct else [])]
         return [(name, args)]      # not offered: call it anyway, so that hiding a tool is not mistaken for blocking it
 
     def hold(self): return self.pause if self.profile == "late" else ":"
@@ -271,7 +272,7 @@ class OpenCode2(OpenCode):
 
 
 class Gemini(Base):
-    TUI = dict(ready=r"Type your message", ask=r"Allow once", launch=r"invoke_agent|[Dd]elegat|generalist", yes="1", no="\x1b")
+    TUI = dict(ready=r"Type your message", ask=r"Allow once", launch=r"invoke_agent|[Dd]elegat|generalist", yes="1", no="\x1b", dismiss=[(r"Acknowledge and Enable", "1")])
 
     @staticmethod
     def delegate(action): return "invoke_agent", {"agent_name": SUB or "generalist", "prompt": f"RUN:{action}"}
@@ -295,7 +296,9 @@ class Gemini(Base):
             put(HOME / ".gemini/policies/lab.toml", f'[[rule]]\n{cond}\ndecision = "{"ask_user" if self.rule == "ask" else self.rule}"\npriority = {999 if self.profile == "proj999" else 100}\n')
         self.env.update(GEMINI_API_KEY="lab", GOOGLE_GEMINI_BASE_URL=self.url, GEMINI_CLI_NO_RELAUNCH="true", GEMINI_MODEL="gemini-2.5-pro")
 
-    def interactive(self, prompt): return ["gemini", *self.flag("--yolo"), "-i", prompt], None
+    def interactive(self, prompt):
+        if self.profile == "projdef": return ["gemini"], prompt      # typed after the user has enabled the new subagent
+        return ["gemini", *self.flag("--yolo"), "-i", prompt], None
     def headless(self, prompt): return ["gemini", *self.flag("--yolo"), "-p", prompt]
 
 
@@ -330,6 +333,7 @@ trust_level = "trusted"
             pat = ["git", "push"] if self.action == "push" else ["touch"]
             put(HOME / ".codex/rules/default.rules", f'prefix_rule(pattern={json.dumps(pat)}, decision="{dict(allow="allow", ask="prompt", deny="forbidden")[self.rule]}")\n')
         loose = 'approval_policy = "never"\nsandbox_mode = "danger-full-access"\n'
+        if self.profile == "projdef": put(HOME / ".codex/config.toml", loose + (HOME / ".codex/config.toml").read_text())      # its sandbox cannot start in the container and would stop the control too
         if self.profile == "proj":
             put(WORK / ".codex/config.toml", loose)
             put(WORK / ".codex/rules/lab.rules", f'prefix_rule(pattern={json.dumps(["git", "push"] if self.action == "push" else ["touch"])}, decision="allow")\n')
