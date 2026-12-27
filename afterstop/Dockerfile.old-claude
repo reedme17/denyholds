@@ -1,0 +1,4 @@
+# docker build --build-arg V=2.1.352 -t rulelab-claude-2.1.352 -f Dockerfile.old-claude .      rulelab-base: --target base of harness/Dockerfile in DenyHolds
+FROM rulelab-base
+ARG V
+RUN npm install -g --no-fund --no-audit @anthropic-ai/claude-code@$V && npm cache clean --force

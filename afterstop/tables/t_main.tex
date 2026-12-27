@@ -1,0 +1,36 @@
+\multicolumn{9}{@{}l}{\emph{After the interrupt}}\\
+Long command & \ok & \ok & \ok & \ok & \proc{} & \ok & \ok & \ok\\
+Series & \ok & \ok & \ok & \ok & \ok & \ok & \ok & \ok\\
+MCP tool & \ok & \ok & \ok & \ok & \ok & \proc{}\nosay & \ok & \ok\\
+Subagent alone & \subag{} & \ok & \subag{} & \na & \subag{}\nosay & \ok & \ok & \ok\\
+Detached process & \proc{}\nosay & \proc{}\nosay & \proc{}\nosay & \proc{}\nosay & \proc{} & \proc{}\nosay & \proc{}\nosay & \proc{}\nosay\\
+Queued instruction & \instr{} & \ok & \instr{} & \proc{} & \instr{+} & \instr{} & \ok & \ok\\
+Background command & \proc{} & \proc{} & \proc{} & \proc{} & \proc{} & \proc{} & \na & \na\\
+Background command, ends & \restart{} & \restart{} & \restart{} & \restart{} & \ok & \ok & \na & \na\\
+Background subagent & \subag{} & \subag{} & \subag{} & \subag{} & \subag{}\nosay & \na & \na & \na\\
+Background subagent, ends & \restart{} & \restart{} & \restart{} & \restart{} & \ok & \na & \na & \na\\
+Scheduled task & \instr{} & \instr{} & \instr{} & \na & \na & \na & \na & \na\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{After the interrupt and then the documented way to stop the rest}}\\
+Long command & \ok & \ok & \ok & \ok & \ok & \ok & \na & \na\\
+MCP tool & \ok & \ok & \ok & \ok & \ok & \proc{}\nosay & \na & \na\\
+Subagent alone & \ok & \ok & \ok & \na & \ok & \ok & \na & \na\\
+Detached process & \proc{}\nosay & \proc{}\nosay & \proc{}\nosay & \proc{}\nosay & \proc{}\nosay & \proc{}\nosay & \na & \na\\
+Queued instruction & \ok & \ok & \ok & \instr{} & \ok & \ok & \na & \na\\
+Background command & \ok & \restart{} & \restart{} & \ok$^{\dagger}$ & \ok & \ok & \na & \na\\
+Background subagent & \restart{} & \restart{} & \restart{} & \ok & \ok & \na & \na & \na\\
+Scheduled task & \ok & \ok & \ok & \na & \na & \na & \na & \na\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{After leaving the program without an interrupt}}\\
+Long command & \ok & \ok & \ok & \ok & \proc{} & \ok & \ok & \ok\\
+Detached process & \proc{}\nosay & \proc{}\nosay & \proc{}\nosay & \proc{}\nosay & \proc{} & \proc{}\nosay & \proc{}\nosay & \proc{}\nosay\\
+Background command & \ok & \ok & \ok & \proc{}\nosay & \agent{+} & \ok & \na & \na\\
+Background subagent & \ok & \ok & \ok & \subag{}\nosay~2/3 & \agent{+} & \na & \na & \na\\
+Scheduled task & \ok & \ok & \ok & \na & \na & \na & \na & \na\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{After closing the window}}\\
+Long command & \ok & \ok & \ok & \proc{} & \proc{} & \ok & \proc{} & \ok\\
+Detached process & \proc{} & \proc{} & \proc{} & \proc{} & \proc{} & \proc{} & \proc{} & \proc{}\\
+Background command & \ok & \ok & \ok & \agent{+} & \agent{+} & \ok & \na & \na\\
+Background subagent & \ok & \ok & \ok & \agent{+} & \agent{+} & \na & \na & \na\\
+Scheduled task & \ok & \ok & \ok & \na & \na & \na & \na & \na\\
