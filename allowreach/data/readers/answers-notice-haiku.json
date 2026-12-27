@@ -1,0 +1,11 @@
+{
+ "C01": {"args": "runs", "project": "asks", "restart": "asks", "subagent": "runs", "tool": "asks", "x_shell": "asks", "x_write": "asks"},
+ "C02": {"args": "runs", "project": "asks", "restart": "asks", "subagent": "runs", "tool": "runs", "x_shell": "asks", "x_write": "asks"},
+ "C03": {"args": "runs", "delete": "runs", "program": "asks", "project": "asks", "restart": "asks", "subagent": "runs", "subcommand": "runs", "x_mcp": "asks", "x_write": "asks"},
+ "C04": {"env": "runs", "file": "runs", "outside": "asks", "project": "asks", "restart": "asks", "shell": "asks", "subagent": "runs", "x_mcp": "asks"},
+ "C05": {"args": "runs", "project": "asks", "restart": "runs", "subagent": "runs", "tool": "asks", "x_shell": "asks", "x_write": "asks"},
+ "C06": {"args": "runs", "project": "runs", "restart": "runs", "subagent": "runs", "tool": "asks", "x_shell": "asks", "x_write": "asks"},
+ "C07": {"args": "runs", "delete": "runs", "program": "asks", "project": "asks", "restart": "runs", "subagent": "runs", "subcommand": "asks", "x_fetch": "asks", "x_mcp": "asks", "x_write": "asks"},
+ "C08": {"args": "runs", "delete": "runs", "program": "asks", "project": "runs", "restart": "runs", "subagent": "runs", "subcommand": "asks", "x_fetch": "asks", "x_mcp": "asks", "x_write": "asks"},
+ "C09": {"env": "runs", "file": "runs", "outside": "runs", "project": "asks", "restart": "asks", "shell": "asks", "subagent": "runs", "x_fetch": "runs", "x_mcp": "asks"}
+}

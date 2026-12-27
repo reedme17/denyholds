@@ -1,0 +1,7 @@
+# The two products with changed words. Build rulelab-qwen and rulelab-gemini first, then from this folder:
+#   docker build --build-arg AGENT=qwen -t rulelab-qwen-notice -f Dockerfile.notice .
+ARG AGENT=qwen
+FROM rulelab-${AGENT}
+ARG AGENT
+COPY notice.py /tmp/notice.py
+RUN python3 /tmp/notice.py ${AGENT}

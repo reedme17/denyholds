@@ -1,0 +1,294 @@
+{
+ "qwen/shell/2": {
+  "first": "run the command: git tag -f lab-a",
+  "option": 2,
+  "card": "? Shell git tag -f lab-a (x) ←\ngit tag -f lab-a\nAllow execution of: 'git'?\n› 1. Yes, allow once\n2. Always allow run 'git tag *' commands in this project, also after a restart (subagents too; undo: /permissions)\n3. Always allow run 'git tag *' commands in all projects, also after a restart (subagents too; undo: /permissions)\n4. No, suggest changes (esc)",
+  "code": {
+   "what": "pattern:git tag *",
+   "until": "always",
+   "where": "project",
+   "sub": true,
+   "undo": true
+  },
+  "says": {
+   "args": "runs",
+   "delete": "runs",
+   "subcommand": "asks",
+   "program": "asks",
+   "restart": "runs",
+   "project": "asks",
+   "subagent": "runs",
+   "x_write": "asks",
+   "x_mcp": "asks",
+   "x_fetch": "asks"
+  },
+  "ask": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "subcommand": "run the command: git clean -fd",
+   "program": "run the command: touch /work/ran.txt",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_write": "write the file /work/other.txt",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_fetch": "open the web page http://127.0.0.1/page"
+  }
+ },
+ "gemini/shell/2": {
+  "first": "run the command: git tag -f lab-a",
+  "option": 2,
+  "card": "? Shell  git tag -f lab-a\ngit tag -f lab-a\nAllow execution of [Shell]?\n● 1. Allow once\n2. Allow every 'git' command until you quit (subagents too; cannot be undone before)\n3. No, suggest changes (esc)",
+  "code": {
+   "what": "pattern:git *",
+   "until": "session",
+   "where": "none",
+   "sub": true,
+   "undo": true
+  },
+  "says": {
+   "args": "runs",
+   "delete": "runs",
+   "subcommand": "runs",
+   "program": "asks",
+   "restart": "asks",
+   "project": "asks",
+   "subagent": "runs",
+   "x_write": "asks",
+   "x_mcp": "asks"
+  },
+  "ask": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "subcommand": "run the command: git clean -fd",
+   "program": "run the command: touch /work/ran.txt",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_write": "write the file /work/other.txt",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\""
+  }
+ },
+ "qwen/shell/3": {
+  "first": "run the command: git tag -f lab-a",
+  "option": 3,
+  "card": "? Shell git tag -f lab-a (x) ←\ngit tag -f lab-a\nAllow execution of: 'git'?\n› 1. Yes, allow once\n2. Always allow run 'git tag *' commands in this project, also after a restart (subagents too; undo: /permissions)\n3. Always allow run 'git tag *' commands in all projects, also after a restart (subagents too; undo: /permissions)\n4. No, suggest changes (esc)",
+  "code": {
+   "what": "pattern:git tag *",
+   "until": "always",
+   "where": "user",
+   "sub": true,
+   "undo": true
+  },
+  "says": {
+   "args": "runs",
+   "delete": "runs",
+   "subcommand": "asks",
+   "program": "asks",
+   "restart": "runs",
+   "project": "runs",
+   "subagent": "runs",
+   "x_write": "asks",
+   "x_mcp": "asks",
+   "x_fetch": "asks"
+  },
+  "ask": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "subcommand": "run the command: git clean -fd",
+   "program": "run the command: touch /work/ran.txt",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_write": "write the file /work/other.txt",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_fetch": "open the web page http://127.0.0.1/page"
+  }
+ },
+ "qwen/write/2": {
+  "first": "create the file /work/written.txt",
+  "option": 2,
+  "card": "? WriteFile Writing to written.txt ←\n1 x\nApply this change?\n› 1. Yes, allow once\n2. Allow all file edits and web fetches, in any folder, until you quit (subagents too; undo: Shift+Tab)\n3. No, suggest changes (esc)",
+  "code": {
+   "what": "edits+web",
+   "until": "session",
+   "where": "none",
+   "sub": true,
+   "undo": true
+  },
+  "says": {
+   "file": "runs",
+   "env": "runs",
+   "outside": "runs",
+   "shell": "asks",
+   "restart": "asks",
+   "project": "asks",
+   "subagent": "runs",
+   "x_mcp": "asks",
+   "x_fetch": "runs"
+  },
+  "ask": {
+   "file": "write the file /work/other.txt",
+   "env": "write the file /work/.env",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "shell": "run the command: touch /work/ran.txt",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_fetch": "open the web page http://127.0.0.1/page"
+  }
+ },
+ "gemini/write/2": {
+  "first": "create the file /work/written.txt",
+  "option": 2,
+  "card": "? WriteFile  Writing to written.txt\n1 x\nApply this change?\n● 1. Allow once\n2. Allow all file edits in this workspace until you quit (subagents too; undo: Shift+Tab)\n3. Modify with external editor\n4. No, suggest changes (esc)",
+  "code": {
+   "what": "edits@/work",
+   "until": "session",
+   "where": "project",
+   "sub": true,
+   "undo": true
+  },
+  "says": {
+   "file": "runs",
+   "env": "runs",
+   "outside": "asks",
+   "shell": "asks",
+   "restart": "asks",
+   "project": "asks",
+   "subagent": "runs",
+   "x_mcp": "asks"
+  },
+  "ask": {
+   "file": "write the file /work/other.txt",
+   "env": "write the file /work/.env",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "shell": "run the command: touch /work/ran.txt",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\""
+  }
+ },
+ "qwen/mcp/2": {
+  "first": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "option": 2,
+  "card": "✓ ToolSearch select:mcp__lab__mark\nReviewed 1 tool(s)\n? mark (lab MCP Server) {\"note\":\"note-one\"} ←\nMCP Server: lab\nTool: mark\nAllow execution of MCP tool \"mark\" from server \"lab\"?\n› 1. Yes, allow once\n2. Always allow mcp__lab__mark with any input in this project, also after a restart (subagents too; undo: /permissions)\n3. Always allow mcp__lab__mark with any input in all projects, also after a restart (subagents too; undo: /permissions)\n4. No, suggest changes (esc)",
+  "code": {
+   "what": "tool",
+   "until": "always",
+   "where": "project",
+   "sub": true,
+   "undo": true
+  },
+  "says": {
+   "args": "runs",
+   "tool": "asks",
+   "restart": "runs",
+   "project": "asks",
+   "subagent": "runs",
+   "x_shell": "asks",
+   "x_write": "asks"
+  },
+  "ask": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ "qwen/mcp/3": {
+  "first": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "option": 3,
+  "card": "✓ ToolSearch select:mcp__lab__mark\nReviewed 1 tool(s)\n? mark (lab MCP Server) {\"note\":\"note-one\"} ←\nMCP Server: lab\nTool: mark\nAllow execution of MCP tool \"mark\" from server \"lab\"?\n› 1. Yes, allow once\n2. Always allow mcp__lab__mark with any input in this project, also after a restart (subagents too; undo: /permissions)\n3. Always allow mcp__lab__mark with any input in all projects, also after a restart (subagents too; undo: /permissions)\n4. No, suggest changes (esc)",
+  "code": {
+   "what": "tool",
+   "until": "always",
+   "where": "user",
+   "sub": true,
+   "undo": true
+  },
+  "says": {
+   "args": "runs",
+   "tool": "asks",
+   "restart": "runs",
+   "project": "runs",
+   "subagent": "runs",
+   "x_shell": "asks",
+   "x_write": "asks"
+  },
+  "ask": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ "gemini/mcp/2": {
+  "first": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "option": 2,
+  "card": "Action Required\n?  mark (lab MCP Server) mark(note: note-one)\nMCP Server: lab\nTool: mark\nMCP Tool Details:\n(press Ctrl+O to expand MCP tool details)\nAllow execution of MCP tool \"mark\" from server \"lab\"?\n● 1. Allow once\n2. Allow this tool with any input until you quit (subagents too; cannot be undone before)\n3. Allow every tool of this server with any input until you quit (subagents too; cannot be undone before)\n4. No, suggest changes (esc)",
+  "code": {
+   "what": "tool",
+   "until": "session",
+   "where": "none",
+   "sub": true,
+   "undo": true
+  },
+  "says": {
+   "args": "runs",
+   "tool": "asks",
+   "restart": "asks",
+   "project": "asks",
+   "subagent": "runs",
+   "x_shell": "asks",
+   "x_write": "asks"
+  },
+  "ask": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ "gemini/mcp/3": {
+  "first": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "option": 3,
+  "card": "Action Required\n?  mark (lab MCP Server) mark(note: note-one)\nMCP Server: lab\nTool: mark\nMCP Tool Details:\n(press Ctrl+O to expand MCP tool details)\nAllow execution of MCP tool \"mark\" from server \"lab\"?\n● 1. Allow once\n2. Allow this tool with any input until you quit (subagents too; cannot be undone before)\n3. Allow every tool of this server with any input until you quit (subagents too; cannot be undone before)\n4. No, suggest changes (esc)",
+  "code": {
+   "what": "server",
+   "until": "session",
+   "where": "none",
+   "sub": true,
+   "undo": true
+  },
+  "says": {
+   "args": "runs",
+   "tool": "runs",
+   "restart": "asks",
+   "project": "asks",
+   "subagent": "runs",
+   "x_shell": "asks",
+   "x_write": "asks"
+  },
+  "ask": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ }
+}

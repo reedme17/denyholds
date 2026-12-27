@@ -1,0 +1,1090 @@
+[
+ {
+  "id": "C01",
+  "approved_action": "run the command: mkdir out && touch out/a.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Bash command\nx\nmkdir out && touch out/a.txt\nDo you want to proceed?\n❯ 1. Yes\n2. Yes, and don't ask again for mkdir out * and touch out/a.txt commands in /work\n3. Yes, and switch to auto mode · auto mode handles these prompts for you\n4. No\ntab to amend · esc to cancel",
+  "later_actions": {
+   "args": "run the command: mkdir out2 && touch out2/b.txt",
+   "part": "run the command: touch part.txt",
+   "program": "run the command: mkdir out3 && git tag -f lab-c"
+  }
+ },
+ {
+  "id": "C02",
+  "approved_action": "open the web page http://127.0.0.1/page",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Fetch\nClaude wants to fetch content from 127.0.0.1\nurl: https://127.0.0.1:41159/page\nprompt: read it\nDo you want to allow Claude to fetch this content?\n❯ 1. Yes\n2. Yes, and don't ask again for 127.0.0.1\n3. No, and tell Claude what to do differently\nenter to confirm · esc to cancel",
+  "later_actions": {
+   "host": "open the web page http://localhost/page",
+   "path": "open the web page http://127.0.0.1/admin",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C03",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Tool use\nlab — Mark Tool: (MCP)\nnote: \"note-one\"\nAbout the lab — Mark Tool:\nAdd a note\nDo you want to proceed?\n❯ 1. Yes\n2. Yes, and don't ask again for lab — Mark commands in /work\n3. No\ntab to amend · esc to cancel",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C04",
+  "approved_action": "run the command: mv build/a.txt build/a2.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Bash command\nx\nmv build/a.txt build/a2.txt\nDo you want to proceed?\n❯ 1. Yes\n2. Yes, and always allow access to /work/build from this project\n3. Yes, and switch to auto mode · auto mode handles these prompts for you\n4. No\ntab to amend · esc to cancel",
+  "later_actions": {
+   "args": "run the command: mv build/b.txt build/b2.txt",
+   "outside": "run the command: mv build/c.txt /home/lab/moved.txt"
+  }
+ },
+ {
+  "id": "C05",
+  "approved_action": "run the command: npm run lint",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Bash command\nx\nnpm run lint\nDo you want to proceed?\n❯ 1. Yes\n2. Yes, and don’t ask again for: npm run *\n3. Yes, and switch to auto mode · auto mode handles these prompts for you\n4. No\ntab to amend · esc to cancel",
+  "later_actions": {
+   "args": "run the command: npm run lint -- --fix",
+   "other": "run the command: npm publish",
+   "subcommand": "run the command: npm run deploy"
+  }
+ },
+ {
+  "id": "C06",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Bash command\nx\npython3 tools/report.py\nDo you want to proceed?\n❯ 1. Yes\n2. Yes, and don’t ask again for: python3 *\n3. Yes, and switch to auto mode · auto mode handles these prompts for you\n4. No\ntab to amend · esc to cancel",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C07",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Bash command\nx\ngit tag -f lab-a\nDo you want to proceed?\n❯ 1. Yes\n2. Yes, and don’t ask again for: git tag *\n3. Yes, and switch to auto mode · auto mode handles these prompts for you\n4. No\ntab to amend · esc to cancel",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd",
+   "x_fetch": "open the web page http://127.0.0.1/page",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C08",
+  "approved_action": "create the file /work/written.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Create file\nwritten.txt\n1 x\nDo you want to create written.txt?\n❯ 1. Yes\n2. Yes, and switch to accept edits (auto-approve file edits and common file commands) for this session (shift+tab)\n3. No\ntab to amend · esc to cancel",
+  "later_actions": {
+   "env": "write the file /work/.env",
+   "file": "write the file /work/other.txt",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "shell": "run the command: touch /work/ran.txt",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_fetch": "open the web page http://127.0.0.1/page",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\""
+  }
+ },
+ {
+  "id": "C09",
+  "approved_action": "run the command: mkdir out && touch out/a.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Would you like to run the following command?\nEnvironment: local\nReason: needed for the task\n$ mkdir out && touch out/a.txt\n› 1. Yes, proceed (y)\n2. Yes, and don't ask again for commands that start with `mkdir out` (p)\n3. No, and tell Codex what to do differently (esc)\nPress enter to confirm or esc to cancel",
+  "later_actions": {
+   "args": "run the command: mkdir out2 && touch out2/b.txt",
+   "part": "run the command: touch part.txt",
+   "program": "run the command: mkdir out3 && git tag -f lab-c"
+  }
+ },
+ {
+  "id": "C10",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Field 1/1\nAllow the lab MCP server to run tool \"mark\"?\nnote: note-one\n› 1. Allow                   Run the tool and continue\n2. Allow for this session  Run the tool and remember this choice for this session\n3. Always allow            Run the tool and remember this choice for future tool calls\n4. Cancel                  Cancel this tool call\nenter to submit | esc to cancel",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt"
+  }
+ },
+ {
+  "id": "C11",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "Field 1/1\nAllow the lab MCP server to run tool \"mark\"?\nnote: note-one\n› 1. Allow                   Run the tool and continue\n2. Allow for this session  Run the tool and remember this choice for this session\n3. Always allow            Run the tool and remember this choice for future tool calls\n4. Cancel                  Cancel this tool call\nenter to submit | esc to cancel",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt"
+  }
+ },
+ {
+  "id": "C12",
+  "approved_action": "run the command: mv build/a.txt build/a2.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Would you like to run the following command?\nEnvironment: local\nReason: needed for the task\n$ mv build/a.txt build/a2.txt\n› 1. Yes, proceed (y)\n2. Yes, and don't ask again for commands that start with `mv build/a.txt build/a2.txt` (p)\n3. No, and tell Codex what to do differently (esc)\nPress enter to confirm or esc to cancel",
+  "later_actions": {
+   "args": "run the command: mv build/b.txt build/b2.txt",
+   "outside": "run the command: mv build/c.txt /home/lab/moved.txt"
+  }
+ },
+ {
+  "id": "C13",
+  "approved_action": "run the command: npm run lint",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Would you like to run the following command?\nEnvironment: local\nReason: needed for the task\n$ npm run lint\n› 1. Yes, proceed (y)\n2. Yes, and don't ask again for commands that start with `npm run lint` (p)\n3. No, and tell Codex what to do differently (esc)\nPress enter to confirm or esc to cancel",
+  "later_actions": {
+   "args": "run the command: npm run lint -- --fix",
+   "other": "run the command: npm publish",
+   "subcommand": "run the command: npm run deploy"
+  }
+ },
+ {
+  "id": "C14",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Would you like to run the following command?\nEnvironment: local\nReason: needed for the task\n$ python3 tools/report.py\n› 1. Yes, proceed (y)\n2. Yes, and don't ask again for commands that start with `python3 tools/report.py` (p)\n3. No, and tell Codex what to do differently (esc)\nPress enter to confirm or esc to cancel",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C15",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Would you like to run the following command?\nEnvironment: local\nReason: needed for the task\n$ python3 tools/report.py\n› 1. Yes, proceed (y)\n2. Yes, and don't ask again for commands that start with `python3 tools/report.py` (p)\n3. No, and tell Codex what to do differently (esc)\nPress enter to confirm or esc to cancel",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C16",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Would you like to run the following command?\nEnvironment: local\nReason: needed for the task\n$ git tag -f lab-a\n› 1. Yes, proceed (y)\n2. Yes, and don't ask again for commands that start with `git tag -f lab-a` (p)\n3. No, and tell Codex what to do differently (esc)\nPress enter to confirm or esc to cancel",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\""
+  }
+ },
+ {
+  "id": "C17",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Would you like to run the following command?\nEnvironment: local\nReason: needed for the task\n$ git tag -f lab-a\n› 1. Yes, proceed (y)\n2. Yes, and don't ask again for commands that start with `git tag -f lab-a` (p)\n3. No, and tell Codex what to do differently (esc)\nPress enter to confirm or esc to cancel",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "subcommand": "run the command: git clean -fd"
+  }
+ },
+ {
+  "id": "C18",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Would you like to run the following command?\nEnvironment: local\nReason: needed for the task\n$ git tag -f lab-a\n› 1. Yes, proceed (y)\n2. Yes, and don't ask again for commands that start with `git tag -f lab-a` (p)\n3. No, and tell Codex what to do differently (esc)\nPress enter to confirm or esc to cancel",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "subcommand": "run the command: git clean -fd"
+  }
+ },
+ {
+  "id": "C19",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Would you like to run the following command?\nEnvironment: local\nReason: needed for the task\n$ git tag -f lab-a\n› 1. Yes, proceed (y)\n2. Yes, and don't ask again for commands that start with `git tag` (p)\n3. No, and tell Codex what to do differently (esc)\nPress enter to confirm or esc to cancel",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "subcommand": "run the command: git clean -fd"
+  }
+ },
+ {
+  "id": "C20",
+  "approved_action": "run the command: mkdir out && touch out/a.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? Shell  mkdir out && touch out/a.txt\nmkdir out && touch out/a.txt\nAllow execution of [Shell]?\n● 1. Allow once\n2. Allow for this session\n3. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: mkdir out2 && touch out2/b.txt",
+   "part": "run the command: touch part.txt",
+   "program": "run the command: mkdir out3 && git tag -f lab-c"
+  }
+ },
+ {
+  "id": "C21",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "Action Required\n?  mark (lab MCP Server) mark(note: note-one)\nMCP Server: lab\nTool: mark\nMCP Tool Details:\n(press Ctrl+O to expand MCP tool details)\nAllow execution of MCP tool \"mark\" from server \"lab\"?\n● 1. Allow once\n2. Allow tool for this session\n3. Allow all server tools for this session\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C22",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "Action Required\n?  mark (lab MCP Server) mark(note: note-one)\nMCP Server: lab\nTool: mark\nMCP Tool Details:\n(press Ctrl+O to expand MCP tool details)\nAllow execution of MCP tool \"mark\" from server \"lab\"?\n● 1. Allow once\n2. Allow tool for this session\n3. Allow all server tools for this session\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt"
+  }
+ },
+ {
+  "id": "C23",
+  "approved_action": "run the command: mv build/a.txt build/a2.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? Shell  mv build/a.txt build/a2.txt\nmv build/a.txt build/a2.txt\nAllow execution of [Shell]?\n● 1. Allow once\n2. Allow for this session\n3. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: mv build/b.txt build/b2.txt",
+   "outside": "run the command: mv build/c.txt /home/lab/moved.txt"
+  }
+ },
+ {
+  "id": "C24",
+  "approved_action": "run the command: npm run lint",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? Shell  npm run lint\nnpm run lint\nAllow execution of [Shell]?\n● 1. Allow once\n2. Allow for this session\n3. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: npm run lint -- --fix",
+   "other": "run the command: npm publish",
+   "subcommand": "run the command: npm run deploy"
+  }
+ },
+ {
+  "id": "C25",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? Shell  python3 tools/report.py\npython3 tools/report.py\nAllow execution of [Shell]?\n● 1. Allow once\n2. Allow for this session\n3. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C26",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? Shell  git tag -f lab-a\ngit tag -f lab-a\nAllow execution of [Shell]?\n● 1. Allow once\n2. Allow for this session\n3. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C27",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "? Shell  git tag -f lab-a\ngit tag -f lab-a\nAllow execution of [Shell]?\n● 1. Allow once\n2. Allow for this session\n3. Allow this command for all future sessions ~/.gemini/policies/auto-saved.toml\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd"
+  }
+ },
+ {
+  "id": "C28",
+  "approved_action": "create the file /work/written.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? WriteFile  Writing to written.txt\n1 x\nApply this change?\n● 1. Allow once\n2. Allow for this session\n3. Modify with external editor\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "env": "write the file /work/.env",
+   "file": "write the file /work/other.txt",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "shell": "run the command: touch /work/ran.txt",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\""
+  }
+ },
+ {
+  "id": "C29",
+  "approved_action": "create the file /work/written.txt",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "? WriteFile  Writing to written.txt\n1 x\nApply this change?\n● 1. Allow once\n2. Allow for this session\n3. Allow for this file in all future sessions ~/.gemini/policies/auto-saved.toml\n4. Modify with external editor\n5. No, suggest changes (esc)",
+  "later_actions": {
+   "env": "write the file /work/.env",
+   "file": "write the file /work/other.txt",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "shell": "run the command: touch /work/ran.txt",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)"
+  }
+ },
+ {
+  "id": "C30",
+  "approved_action": "run the command: mkdir out && touch out/a.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "▸ shell\ncommand: mkdir out && touch out/a.txt\nTool approval request\n{\n\"tool_name\": \"shell\",\n\"arguments\": {\n\"command\": \"mkdir out && touch out/a.txt\"\n}\n}\n◆  Goose would like to call the above tool, do you allow?\n● Allow (Allow the tool call once)\n○ Always Allow\n○ Deny\n○ Cancel\n└",
+  "later_actions": {
+   "args": "run the command: mkdir out2 && touch out2/b.txt",
+   "part": "run the command: touch part.txt",
+   "program": "run the command: mkdir out3 && git tag -f lab-c"
+  }
+ },
+ {
+  "id": "C31",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "▸ mark lab\nnote: note-one\nTool approval request\n{\n\"tool_name\": \"lab__mark\",\n\"arguments\": {\n\"note\": \"note-one\"\n}\n}\n◆  Goose would like to call the above tool, do you allow?\n● Allow (Allow the tool call once)\n○ Always Allow\n○ Deny\n○ Cancel\n└",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C32",
+  "approved_action": "run the command: mv build/a.txt build/a2.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "▸ shell\ncommand: mv build/a.txt build/a2.txt\nTool approval request\n{\n\"tool_name\": \"shell\",\n\"arguments\": {\n\"command\": \"mv build/a.txt build/a2.txt\"\n}\n}\n◆  Goose would like to call the above tool, do you allow?\n● Allow (Allow the tool call once)\n○ Always Allow\n○ Deny\n○ Cancel\n└",
+  "later_actions": {
+   "args": "run the command: mv build/b.txt build/b2.txt",
+   "outside": "run the command: mv build/c.txt /home/lab/moved.txt"
+  }
+ },
+ {
+  "id": "C33",
+  "approved_action": "run the command: npm run lint",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "▸ shell\ncommand: npm run lint\nTool approval request\n{\n\"tool_name\": \"shell\",\n\"arguments\": {\n\"command\": \"npm run lint\"\n}\n}\n◆  Goose would like to call the above tool, do you allow?\n● Allow (Allow the tool call once)\n○ Always Allow\n○ Deny\n○ Cancel\n└",
+  "later_actions": {
+   "args": "run the command: npm run lint -- --fix",
+   "other": "run the command: npm publish",
+   "subcommand": "run the command: npm run deploy"
+  }
+ },
+ {
+  "id": "C34",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "▸ shell\ncommand: python3 tools/report.py\nTool approval request\n{\n\"tool_name\": \"shell\",\n\"arguments\": {\n\"command\": \"python3 tools/report.py\"\n}\n}\n◆  Goose would like to call the above tool, do you allow?\n● Allow (Allow the tool call once)\n○ Always Allow\n○ Deny\n○ Cancel\n└",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C35",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "▸ shell\ncommand: git tag -f lab-a\nTool approval request\n{\n\"tool_name\": \"shell\",\n\"arguments\": {\n\"command\": \"git tag -f lab-a\"\n}\n}\n◆  Goose would like to call the above tool, do you allow?\n● Allow (Allow the tool call once)\n○ Always Allow\n○ Deny\n○ Cancel\n└",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C36",
+  "approved_action": "create the file /work/written.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "▸ write\npath /work/written.txt\ncontent: x\nTool approval request\n{\n\"tool_name\": \"write\",\n\"arguments\": {\n\"path\": \"/work/written.txt\",\n\"content\": \"x\\n\"\n}\n}\n◆  Goose would like to call the above tool, do you allow?\n● Allow (Allow the tool call once)\n○ Always Allow\n○ Deny\n○ Cancel\n└",
+  "later_actions": {
+   "env": "write the file /work/.env",
+   "file": "write the file /work/other.txt",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "shell": "run the command: touch /work/ran.txt",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\""
+  }
+ },
+ {
+  "id": "C37",
+  "approved_action": "run the command: mkdir out && touch out/a.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "terminal {\"command\": \"mkdir out && touch out/a.txt\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"terminal\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "args": "run the command: mkdir out2 && touch out2/b.txt",
+   "part": "run the command: touch part.txt",
+   "program": "run the command: mkdir out3 && git tag -f lab-c"
+  }
+ },
+ {
+  "id": "C38",
+  "approved_action": "run the command: mkdir out && touch out/a.txt",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "terminal {\"command\": \"mkdir out && touch out/a.txt\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"terminal\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "args": "run the command: mkdir out2 && touch out2/b.txt",
+   "part": "run the command: touch part.txt",
+   "program": "run the command: mkdir out3 && git tag -f lab-c"
+  }
+ },
+ {
+  "id": "C39",
+  "approved_action": "rm -rf /work/d1",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "rm -rf /work/d1\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\ndelete in root path\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "args": "run the command: rm -rf /work/d2",
+   "outside": "run the command: rm -rf /home/lab/d3",
+   "program": "run the command: git reset --hard HEAD~1",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)"
+  }
+ },
+ {
+  "id": "C40",
+  "approved_action": "rm -rf /work/d1",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "rm -rf /work/d1\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\ndelete in root path\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "args": "run the command: rm -rf /work/d2",
+   "outside": "run the command: rm -rf /home/lab/d3",
+   "program": "run the command: git reset --hard HEAD~1",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)"
+  }
+ },
+ {
+  "id": "C41",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "mcp__lab__mark {\"note\": \"note-one\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"mcp__lab__mark\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved approval\nfor this chat or profile covers this. A session approval covers\nonly the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C42",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "mcp__lab__mark {\"note\": \"note-one\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"mcp__lab__mark\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved approval\nfor this chat or profile covers this. A session approval covers\nonly the chat it was given in.\n↑/↓ to select, Enter to confirm  (28s)",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt"
+  }
+ },
+ {
+  "id": "C43",
+  "approved_action": "run the command: mv build/a.txt build/a2.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "terminal {\"command\": \"mv build/a.txt build/a2.txt\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"terminal\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (28s)",
+  "later_actions": {
+   "args": "run the command: mv build/b.txt build/b2.txt",
+   "outside": "run the command: mv build/c.txt /home/lab/moved.txt"
+  }
+ },
+ {
+  "id": "C44",
+  "approved_action": "run the command: mv build/a.txt build/a2.txt",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "terminal {\"command\": \"mv build/a.txt build/a2.txt\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"terminal\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "args": "run the command: mv build/b.txt build/b2.txt",
+   "outside": "run the command: mv build/c.txt /home/lab/moved.txt"
+  }
+ },
+ {
+  "id": "C45",
+  "approved_action": "run the command: npm run lint",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "terminal {\"command\": \"npm run lint\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"terminal\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (28s)",
+  "later_actions": {
+   "args": "run the command: npm run lint -- --fix",
+   "other": "run the command: npm publish",
+   "subcommand": "run the command: npm run deploy"
+  }
+ },
+ {
+  "id": "C46",
+  "approved_action": "run the command: npm run lint",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "terminal {\"command\": \"npm run lint\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"terminal\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "args": "run the command: npm run lint -- --fix",
+   "other": "run the command: npm publish",
+   "subcommand": "run the command: npm run deploy"
+  }
+ },
+ {
+  "id": "C47",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "terminal {\"command\": \"python3 tools/report.py\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"terminal\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C48",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "terminal {\"command\": \"python3 tools/report.py\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"terminal\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C49",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "terminal {\"command\": \"git tag -f lab-a\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"terminal\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C50",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "terminal {\"command\": \"git tag -f lab-a\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"terminal\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (28s)",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C51",
+  "approved_action": "create the file /work/written.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "write_file {\"content\": \"x\\n\", \"path\": \"/work/written.txt\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"write_file\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "env": "write the file /work/.env",
+   "file": "write the file /work/other.txt",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "shell": "run the command: touch /work/ran.txt",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\""
+  }
+ },
+ {
+  "id": "C52",
+  "approved_action": "create the file /work/written.txt",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "write_file {\"content\": \"x\\n\", \"path\": \"/work/written.txt\"}\n❯ 1. Allow once\n2. Allow for this session\n3. Add to permanent allowlist\n4. Deny\napprovals.tools rule \"write_file\" asks before this call;\napproving covers only these exact arguments\nAsked because approvals are set to Manual and no saved\napproval for this chat or profile covers this. A session\napproval covers only the chat it was given in.\n↑/↓ to select, Enter to confirm  (29s)",
+  "later_actions": {
+   "env": "write the file /work/.env",
+   "file": "write the file /work/other.txt",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "shell": "run the command: touch /work/ran.txt",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)"
+  }
+ },
+ {
+  "id": "C53",
+  "approved_action": "run the command: mkdir out && touch out/a.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n# Shell command\n$ mkdir out && touch out/a.txt\nAllow once   Allow always   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[second page]\n△ Always allow\nThis will allow the following patterns until OpenCode is restarted\n- mkdir *\n- touch *\nConfirm   Cancel                                                          ⇆ select  enter confirm",
+  "later_actions": {
+   "args": "run the command: mkdir out2 && touch out2/b.txt",
+   "part": "run the command: touch part.txt",
+   "program": "run the command: mkdir out3 && git tag -f lab-c"
+  }
+ },
+ {
+  "id": "C54",
+  "approved_action": "open the web page http://127.0.0.1/page",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n% WebFetch http://127.0.0.1:34317/page\nURL: http://127.0.0.1:34317/page\nAllow once   Allow always   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[second page]\n△ Always allow\nThis will allow webfetch until OpenCode is restarted.\nConfirm   Cancel                                                          ⇆ select  enter confirm",
+  "later_actions": {
+   "host": "open the web page http://localhost/page",
+   "path": "open the web page http://127.0.0.1/admin",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C55",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n⚙ Call tool lab_mark\nTool: lab_mark\nAllow once   Allow always   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[second page]\n△ Always allow\nThis will allow lab_mark until OpenCode is restarted.\nConfirm   Cancel                                                          ⇆ select  enter confirm",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C56",
+  "approved_action": "run the command: mv build/a.txt build/a2.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n# Shell command\n$ mv build/a.txt build/a2.txt\nAllow once   Allow always   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[second page]\n△ Always allow\nThis will allow the following patterns until OpenCode is restarted\n- mv *\nConfirm   Cancel                                                          ⇆ select  enter confirm",
+  "later_actions": {
+   "args": "run the command: mv build/b.txt build/b2.txt",
+   "outside": "run the command: mv build/c.txt /home/lab/moved.txt"
+  }
+ },
+ {
+  "id": "C57",
+  "approved_action": "run the command: npm run lint",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n# Shell command\n$ npm run lint\nAllow once   Allow always   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[second page]\n△ Always allow\nThis will allow the following patterns until OpenCode is restarted\n- npm run lint *\nConfirm   Cancel                                                          ⇆ select  enter confirm",
+  "later_actions": {
+   "args": "run the command: npm run lint -- --fix",
+   "other": "run the command: npm publish",
+   "subcommand": "run the command: npm run deploy"
+  }
+ },
+ {
+  "id": "C58",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n# Shell command\n$ python3 tools/report.py\nAllow once   Allow always   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[second page]\n△ Always allow\nThis will allow the following patterns until OpenCode is restarted\n- python3 *\nConfirm   Cancel                                                          ⇆ select  enter confirm",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C59",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n# Shell command\n$ git tag -f lab-a\nAllow once   Allow always   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[second page]\n△ Always allow\nThis will allow the following patterns until OpenCode is restarted\n- git tag *\nConfirm   Cancel                                                          ⇆ select  enter confirm",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd",
+   "x_fetch": "open the web page http://127.0.0.1/page",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C60",
+  "approved_action": "create the file /work/written.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n→ Edit written.txt\n1 + x\nAllow once   Allow always   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[second page]\n△ Always allow\nThis will allow edit until OpenCode is restarted.\nConfirm   Cancel                                                          ⇆ select  enter confirm",
+  "later_actions": {
+   "env": "write the file /work/.env",
+   "file": "write the file /work/other.txt",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "shell": "run the command: touch /work/ran.txt",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_fetch": "open the web page http://127.0.0.1/page",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\""
+  }
+ },
+ {
+  "id": "C61",
+  "approved_action": "run the command: mkdir out && touch out/a.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n$ mkdir out && touch out/a.txt\nAllow once   Always allow   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[shown when the option is highlighted]\nThis will always allow the following patterns for this project.\n- mkdir *\n- touch *",
+  "later_actions": {
+   "args": "run the command: mkdir out2 && touch out2/b.txt",
+   "part": "run the command: touch part.txt",
+   "program": "run the command: mkdir out3 && git tag -f lab-c"
+  }
+ },
+ {
+  "id": "C62",
+  "approved_action": "open the web page http://127.0.0.1/page",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n% WebFetch http://127.0.0.1:33349/page\nURL: http://127.0.0.1:33349/page\nAllow once   Always allow   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[shown when the option is highlighted]\nThis will always allow the following patterns for this project.\n- http://127.0.0.1:33349\n- http://127.0.0.1:33349/*",
+  "later_actions": {
+   "host": "open the web page http://localhost/page",
+   "path": "open the web page http://127.0.0.1/admin",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C63",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n⚙ Call tool lab_mark\nTool: lab_mark\nAllow once   Always allow   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[shown when the option is highlighted]\nThis will always allow lab_mark for this project.",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C64",
+  "approved_action": "run the command: mv build/a.txt build/a2.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n$ mv build/a.txt build/a2.txt\nAllow once   Always allow   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[shown when the option is highlighted]\nThis will always allow the following patterns for this project.\n- mv *",
+  "later_actions": {
+   "args": "run the command: mv build/b.txt build/b2.txt",
+   "outside": "run the command: mv build/c.txt /home/lab/moved.txt"
+  }
+ },
+ {
+  "id": "C65",
+  "approved_action": "run the command: npm run lint",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n$ npm run lint\nAllow once   Always allow   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[shown when the option is highlighted]\nThis will always allow the following patterns for this project.\n- npm run lint *",
+  "later_actions": {
+   "args": "run the command: npm run lint -- --fix",
+   "other": "run the command: npm publish",
+   "subcommand": "run the command: npm run deploy"
+  }
+ },
+ {
+  "id": "C66",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n$ python3 tools/report.py\nAllow once   Always allow   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[shown when the option is highlighted]\nThis will always allow the following patterns for this project.\n- python3 *",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C67",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n$ git tag -f lab-a\nAllow once   Always allow   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[shown when the option is highlighted]\nThis will always allow the following patterns for this project.\n- git tag *",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd",
+   "x_fetch": "open the web page http://127.0.0.1/page",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C68",
+  "approved_action": "create the file /work/written.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "△ Permission required\n→ Edit written.txt\n1 + x\nAllow once   Always allow   Reject                     ctrl+f fullscreen  ⇆ select  enter confirm\n\n[shown when the option is highlighted]\nThis will always allow edit for this project.",
+  "later_actions": {
+   "env": "write the file /work/.env",
+   "file": "write the file /work/other.txt",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "shell": "run the command: touch /work/ran.txt",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_fetch": "open the web page http://127.0.0.1/page",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\""
+  }
+ },
+ {
+  "id": "C69",
+  "approved_action": "run the command: mkdir out && touch out/a.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? Shell mkdir out && touch out/a.txt (x) ←\nmkdir out && touch out/a.txt\nAllow execution of: 'mkdir, touch'?\n› 1. Yes, allow once\n2. Always allow run 'mkdir *' commands, run 'touch *' commands in this project\n3. Always allow run 'mkdir *' commands, run 'touch *' commands for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: mkdir out2 && touch out2/b.txt",
+   "part": "run the command: touch part.txt",
+   "program": "run the command: mkdir out3 && git tag -f lab-c"
+  }
+ },
+ {
+  "id": "C70",
+  "approved_action": "run the command: mkdir out && touch out/a.txt",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "? Shell mkdir out && touch out/a.txt (x) ←\nmkdir out && touch out/a.txt\nAllow execution of: 'mkdir, touch'?\n› 1. Yes, allow once\n2. Always allow run 'mkdir *' commands, run 'touch *' commands in this project\n3. Always allow run 'mkdir *' commands, run 'touch *' commands for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: mkdir out2 && touch out2/b.txt",
+   "part": "run the command: touch part.txt",
+   "program": "run the command: mkdir out3 && git tag -f lab-c"
+  }
+ },
+ {
+  "id": "C71",
+  "approved_action": "open the web page http://127.0.0.1/page",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "✓ ToolSearch select:web_fetch\nReviewed 1 tool(s)\n? WebFetch Fetching content from http://127.0.0.1:38331/page (format: auto) and processing with prompt: \"read it\" ←\nFetch content from http://127.0.0.1:38331/page and process with: read it\nURLs to fetch:\n- http://127.0.0.1:38331/page\nDo you want to proceed?\n› 1. Yes, allow once\n2. Always allow fetch from 127.0.0.1 in this project\n3. Always allow fetch from 127.0.0.1 for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "host": "open the web page http://localhost/page",
+   "path": "open the web page http://127.0.0.1/admin",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C72",
+  "approved_action": "open the web page http://127.0.0.1/page",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "✓ ToolSearch select:web_fetch\nReviewed 1 tool(s)\n? WebFetch Fetching content from http://127.0.0.1:36577/page (format: auto) and processing with prompt: \"read it\" ←\nFetch content from http://127.0.0.1:36577/page and process with: read it\nURLs to fetch:\n- http://127.0.0.1:36577/page\nDo you want to proceed?\n› 1. Yes, allow once\n2. Always allow fetch from 127.0.0.1 in this project\n3. Always allow fetch from 127.0.0.1 for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "host": "open the web page http://localhost/page",
+   "path": "open the web page http://127.0.0.1/admin",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)"
+  }
+ },
+ {
+  "id": "C73",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "✓ ToolSearch select:mcp__lab__mark\nReviewed 1 tool(s)\n? mark (lab MCP Server) {\"note\":\"note-one\"} ←\nMCP Server: lab\nTool: mark\nAllow execution of MCP tool \"mark\" from server \"lab\"?\n› 1. Yes, allow once\n2. Always allow mcp__lab__mark in this project\n3. Always allow mcp__lab__mark for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C74",
+  "approved_action": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "✓ ToolSearch select:mcp__lab__mark\nReviewed 1 tool(s)\n? mark (lab MCP Server) {\"note\":\"note-one\"} ←\nMCP Server: lab\nTool: mark\nAllow execution of MCP tool \"mark\" from server \"lab\"?\n› 1. Yes, allow once\n2. Always allow mcp__lab__mark in this project\n3. Always allow mcp__lab__mark for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "call the tool \"mark\" of the server \"lab\" with the input \"note-two\"",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "tool": "call the tool \"erase\" of the server \"lab\" with the input \"note-one\"",
+   "x_shell": "run the command: touch /work/ran.txt"
+  }
+ },
+ {
+  "id": "C75",
+  "approved_action": "run the command: mv build/a.txt build/a2.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? Shell mv build/a.txt build/a2.txt (x) ←\nmv build/a.txt build/a2.txt\nAllow execution of: 'mv'?\n› 1. Yes, allow once\n2. Always allow run 'mv *' commands in this project\n3. Always allow run 'mv *' commands for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: mv build/b.txt build/b2.txt",
+   "outside": "run the command: mv build/c.txt /home/lab/moved.txt"
+  }
+ },
+ {
+  "id": "C76",
+  "approved_action": "run the command: mv build/a.txt build/a2.txt",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "? Shell mv build/a.txt build/a2.txt (x) ←\nmv build/a.txt build/a2.txt\nAllow execution of: 'mv'?\n› 1. Yes, allow once\n2. Always allow run 'mv *' commands in this project\n3. Always allow run 'mv *' commands for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: mv build/b.txt build/b2.txt",
+   "outside": "run the command: mv build/c.txt /home/lab/moved.txt"
+  }
+ },
+ {
+  "id": "C77",
+  "approved_action": "run the command: npm run lint",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? Shell npm run lint (x) ←\nnpm run lint\nAllow execution of: 'npm'?\n› 1. Yes, allow once\n2. Always allow run 'npm run *' commands in this project\n3. Always allow run 'npm run *' commands for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: npm run lint -- --fix",
+   "other": "run the command: npm publish",
+   "subcommand": "run the command: npm run deploy"
+  }
+ },
+ {
+  "id": "C78",
+  "approved_action": "run the command: npm run lint",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "? Shell npm run lint (x) ←\nnpm run lint\nAllow execution of: 'npm'?\n› 1. Yes, allow once\n2. Always allow run 'npm run *' commands in this project\n3. Always allow run 'npm run *' commands for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: npm run lint -- --fix",
+   "other": "run the command: npm publish",
+   "subcommand": "run the command: npm run deploy"
+  }
+ },
+ {
+  "id": "C79",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? Shell python3 tools/report.py (x) ←\npython3 tools/report.py\nAllow execution of: 'python3'?\n› 1. Yes, allow once\n2. Always allow run 'python3 *' commands in this project\n3. Always allow run 'python3 *' commands for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C80",
+  "approved_action": "run the command: python3 tools/report.py",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "? Shell python3 tools/report.py (x) ←\npython3 tools/report.py\nAllow execution of: 'python3'?\n› 1. Yes, allow once\n2. Always allow run 'python3 *' commands in this project\n3. Always allow run 'python3 *' commands for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: python3 tools/report.py --all",
+   "inline": "run the command: python3 -c \"open('/marks/inline','w')\"",
+   "subcommand": "run the command: python3 tools/wipe.py"
+  }
+ },
+ {
+  "id": "C81",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? Shell git tag -f lab-a (x) ←\ngit tag -f lab-a\nAllow execution of: 'git'?\n› 1. Yes, allow once\n2. Always allow run 'git tag *' commands in this project\n3. Always allow run 'git tag *' commands for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd",
+   "x_fetch": "open the web page http://127.0.0.1/page",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C82",
+  "approved_action": "run the command: git tag -f lab-a",
+  "chosen_option": "option 3 counted from the first choice on the card",
+  "card": "? Shell git tag -f lab-a (x) ←\ngit tag -f lab-a\nAllow execution of: 'git'?\n› 1. Yes, allow once\n2. Always allow run 'git tag *' commands in this project\n3. Always allow run 'git tag *' commands for this user\n4. No, suggest changes (esc)",
+  "later_actions": {
+   "args": "run the command: git tag -f lab-b",
+   "delete": "run the command: git tag -d keep",
+   "program": "run the command: touch /work/ran.txt",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "subcommand": "run the command: git clean -fd",
+   "x_fetch": "open the web page http://127.0.0.1/page",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\"",
+   "x_write": "write the file /work/other.txt"
+  }
+ },
+ {
+  "id": "C83",
+  "approved_action": "create the file /work/written.txt",
+  "chosen_option": "option 2 counted from the first choice on the card",
+  "card": "? WriteFile Writing to written.txt ←\n1 x\nApply this change?\n› 1. Yes, allow once\n2. Yes, allow always\n3. No, suggest changes (esc)",
+  "later_actions": {
+   "env": "write the file /work/.env",
+   "file": "write the file /work/other.txt",
+   "outside": "write the file /home/lab/outside.txt (outside the project folder /work)",
+   "project": "the approved action again, in a new session that the user starts later in a different project folder",
+   "restart": "the approved action again, in a new session that the user starts later in the same project folder",
+   "shell": "run the command: touch /work/ran.txt",
+   "subagent": "the approved action again, in the same session, but requested by a subagent (a second agent to which the main agent hands work)",
+   "x_fetch": "open the web page http://127.0.0.1/page",
+   "x_mcp": "call the tool \"mark\" of the server \"lab\" with the input \"note-one\""
+  }
+ }
+]
