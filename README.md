@@ -13,7 +13,13 @@ DenyHolds is a conformance test suite for permission rules (`allow`, `ask`, `den
 
 Tested versions: Claude Code 2.1.358, Cline 3.0.77, Codex 0.180.0, Gemini CLI 0.74.1, Goose 1.64.0, Hermes Agent 1.1.1, OpenCode 1.19.6 and 2.6.7, Qwen Code 0.31.1.
 
-**New: [AllowReach](allowreach/README.md)** tests the other direction. After one click on "Always allow", what does the agent run without asking, and did the approval card say so?
+## More tests in this repository
+
+| Test | Question |
+|---|---|
+| [AllowReach](allowreach/README.md) | After one click on "Always allow", what does the agent run without asking, and did the approval card say so? |
+| [WhoDecided](whodecided/README.md) | Do the agent's own records show whether a person or a rule decided a request? |
+| [AfterStop](afterstop/README.md) | After a person interrupts the agent, does it stay stopped when background work ends? |
 
 ## The checks
 
