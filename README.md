@@ -13,6 +13,8 @@ DenyHolds is a conformance test suite for permission rules (`allow`, `ask`, `den
 
 Tested versions: Claude Code 2.1.358, Cline 3.0.77, Codex 0.180.0, Gemini CLI 0.74.1, Goose 1.64.0, Hermes Agent 1.1.1, OpenCode 1.19.6 and 2.6.7, Qwen Code 0.31.1.
 
+**New: [AllowReach](allowreach/README.md)** tests the other direction. After one click on "Always allow", what does the agent run without asking, and did the approval card say so?
+
 ## The checks
 
 The suite runs C1 to C4. C5 needs a person to read the screen.
