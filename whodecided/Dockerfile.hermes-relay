@@ -1,0 +1,4 @@
+# docker build -t rulelab-hermesrelay -f Dockerfile.hermes-relay .      Hermes Agent with its telemetry plugin
+FROM rulelab-hermes
+USER root
+RUN uv pip install --python /opt/hermes/bin/python "nemo-relay==1.0.1"
